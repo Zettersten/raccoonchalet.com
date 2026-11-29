@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-29",
   "articles": [
     {
       "slug": "first-ski-weekend-bryce-resort",
@@ -536,6 +536,84 @@
           "title": "Shenandoah Caverns Official Homepage and Events",
           "url": "https://shenandoahcaverns.com/",
           "checkedAt": "2026-11-22"
+        }
+      ],
+      "aiAssisted": true,
+      "imageDisclosure": "AI-generated editorial illustration. It does not show Raccoon Chalet or a specific local destination."
+    },
+    {
+      "slug": "lake-laura-off-season-walk",
+      "title": "Lake Laura Beyond Beach Season: A Trail Planning Guide",
+      "description": "Plan a Lake Laura walk from Raccoon Chalet with official access checks, parking questions, trail guidance, and a practical bad-weather backup.",
+      "category": "Out in Basye",
+      "season": "Fall through spring",
+      "author": "wendy-zettersten",
+      "publishedAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "hero": {
+        "src": "assets/guides/lake-laura-off-season-walk-hero.webp",
+        "alt": "Illustration of walkers on a wooded lakeside trail in late autumn, not a depiction of an actual Lake Laura location."
+      },
+      "ogImage": "assets/guides/lake-laura-off-season-walk-og.png",
+      "readingMinutes": 3,
+      "sections": [
+        {
+          "heading": "Can you plan a walk outside beach season?",
+          "paragraphs": [
+            "Before leaving Raccoon Chalet in Basye, separate the beach schedule from the trail question. Bryce’s FAQs distinguish the winter beach closure from the public path around the lake, while its Lake Laura page describes the trail as a year-round activity. That supports considering an off-season walk, not assuming access on a particular day.",
+            "Read the Lake Laura entry on Bryce’s Hours of Operation page for seasonal operating information. Plan a land-based outing, and do not build the trip around swimming, rentals, or refreshments unless Bryce confirms the relevant services for your visit."
+          ]
+        },
+        {
+          "heading": "What should you check before leaving the chalet?",
+          "paragraphs": [
+            "Use Bryce’s Conditions page for mountain weather context, but check the date on the written report. Its webcam and trail-status lists concern the mountain, including ski and bike terrain, rather than a dedicated Lake Laura walking-trail report. A clear webcam view or an open mountain trail is not confirmation of lakeside footing.",
+            "Next, use the official Contact page, which provides telephone contacts, a Lake Laura department listing, and a contact form. Ask whether the walking route has closures or maintenance restrictions, whether ice, mud, or fallen trees have been reported, and which parking entrance is usable. Ask about restroom availability too. These are questions to resolve, not conditions or facilities this guide can confirm.",
+            "For a same-day decision, try calling rather than relying on a form response. If lake staff are unavailable, ask the main resort contact who can confirm access. No reply is not confirmation."
+          ]
+        },
+        {
+          "heading": "Where should you park and join the trail?",
+          "paragraphs": [
+            "Bryce lists the parking area below the dam and the boat-launch lot at the southern end of the lake as trail starting points. It also lists the beach area, but confirm that entrance separately outside beach season. The Lake Laura page includes lake-specific directions information.",
+            "Identify your intended starting point before departure and confirm the parking location with staff. Save that location rather than navigating only to the resort’s main address. Ask whether gates or temporary restrictions affect your chosen entrance and whether you can return to the same lot.",
+            "On arrival, read notices before leaving the car. If signs contradict earlier information, follow the posted restriction and seek clarification. Do not bypass a closed gate or improvise a route through a restricted area."
+          ]
+        },
+        {
+          "heading": "How should you pace the walk and handle a change of plan?",
+          "paragraphs": [
+            "Bryce estimates 90 to 120 minutes for the circuit, describes its difficulty as easy to moderate, and identifies the trail as not wheelchair accessible. Use that estimate as a planning baseline, not a completion target; allow extra time for pauses and your group’s pace.",
+            "Choose a daylight window with room to return early. Wear footwear with grip and bring warm layers, water, and a snack prepared in the chalet’s fully equipped kitchen. If anyone needs step-free access, choose another plan rather than relying on the difficulty rating. For a shorter visit, ask staff whether an out-and-back walk from the confirmed entrance is suitable.",
+            "Agree on a turnaround time before starting. If footing is slippery, the route is obstructed, or anyone is uncomfortable, turn back rather than feeling obliged to finish the loop. If access cannot be confirmed before departure, keep the walk off the schedule and settle in for a film in the chalet’s home theater instead."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lake Laura at Bryce Resort",
+          "url": "https://bryceresort.com/summer/lake-laura",
+          "checkedAt": "2026-11-29"
+        },
+        {
+          "title": "Frequently Asked Questions at Bryce Resort",
+          "url": "https://bryceresort.com/mountain-info/faqs",
+          "checkedAt": "2026-11-29"
+        },
+        {
+          "title": "Hours of Operation at Bryce Resort",
+          "url": "https://bryceresort.com/mountain-info/hours",
+          "checkedAt": "2026-11-29"
+        },
+        {
+          "title": "Mountain Conditions at Bryce Resort",
+          "url": "https://bryceresort.com/mountain-info/conditions",
+          "checkedAt": "2026-11-29"
+        },
+        {
+          "title": "Contact Bryce Resort",
+          "url": "https://bryceresort.com/contact",
+          "checkedAt": "2026-11-29"
         }
       ],
       "aiAssisted": true,
