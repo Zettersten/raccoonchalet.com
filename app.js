@@ -77,12 +77,14 @@ function initGallery() {
   const caption = document.getElementById('viewer-caption');
   const count = document.getElementById('viewer-count');
   const close = document.getElementById('viewer-close');
+  const fit = document.getElementById('viewer-fit');
   const previous = document.getElementById('viewer-prev');
   const next = document.getElementById('viewer-next');
   const stage = viewer.querySelector('.photo-viewer-stage');
   const transitionCanvas = document.getElementById('viewer-transition-canvas');
   if (!image || !caption || !count || !close || !previous || !next || !stage) return;
   const photoTransition = transitionCanvas ? createPhotoTransition(transitionCanvas, { mode: 'contain' }) : null;
+  const phoneViewer = matchMedia('(max-width:700px), (max-height:500px) and (pointer:coarse)');
 
   let activeIndex = 0;
   let transitionRun = 0;
@@ -90,6 +92,19 @@ function initGallery() {
   let previousOverflow = '';
   let previousRootOverflowY = '';
   let neighborPreloads = [];
+
+  function syncPhotoMode() {
+    if (!photoTransition) return;
+    photoTransition.mode = !phoneViewer.matches || viewer.classList.contains('is-contained') ? 'contain' : 'cover';
+    photoTransition.resize();
+  }
+
+  fit?.addEventListener('click', () => {
+    const contained = viewer.classList.toggle('is-contained');
+    fit.textContent = contained ? 'Fill screen' : 'View full photo';
+    syncPhotoMode();
+  });
+  phoneViewer.addEventListener('change', syncPhotoMode);
 
   function warmNeighborPhotos() {
     if (navigator.connection?.saveData) return;
@@ -101,6 +116,7 @@ function initGallery() {
   }
 
   function showPhoto(index, direction = 1) {
+    syncPhotoMode();
     const oldPhoto = photos[activeIndex];
     activeIndex = (index + photos.length) % photos.length;
     const photo = photos[activeIndex];
@@ -215,6 +231,9 @@ function initGallery() {
     photoTransition?.hide();
     transitionCanvas?.classList.remove('is-active');
     neighborPreloads = [];
+    viewer.classList.remove('is-contained');
+    if (fit) fit.textContent = 'View full photo';
+    syncPhotoMode();
     document.body.style.overflow = previousOverflow;
     document.documentElement.style.overflowY = previousRootOverflowY;
     image.removeAttribute('src');
