@@ -220,7 +220,7 @@
 .guide-hero-link:hover,.guide-close a:hover,.guide-back-link:hover{color:#f1b18d}
 .guide-read-link:hover{color:#7a3b2b}
 
-/* Landscape linework belongs to the open editorial fields, never the photos. */
+/* Place-specific silhouettes belong to the open editorial fields. */
 .guide-intro,.guide-stories,.guide-close,.guide-article-header{position:relative;isolation:isolate}
 .guide-intro::before,.guide-stories::before,.guide-close::before,.guide-article-header::before{
   content:"";
@@ -234,54 +234,61 @@
   mask-size:contain;
 }
 .guide-intro::before{
-  right:-3vw;
+  left:50%;
   bottom:0;
-  width:min(56vw,820px);
-  height:min(29vw,420px);
-  opacity:.065;
-  -webkit-mask-image:url("assets/illustrations/ridge-contours.svg");
-  mask-image:url("assets/illustrations/ridge-contours.svg");
+  width:100vw;
+  height:min(32vw,430px);
+  transform:translateX(-50%);
+  opacity:.11;
+  -webkit-mask-image:url("assets/illustrations/mountain-panorama.svg");
+  mask-image:url("assets/illustrations/mountain-panorama.svg");
+  -webkit-mask-size:cover;
+  mask-size:cover;
   -webkit-mask-position:right bottom;
   mask-position:right bottom;
 }
 .guide-stories::before{
-  top:1.5rem;
-  right:0;
-  width:min(63vw,920px);
-  height:clamp(240px,32vw,460px);
-  opacity:.055;
-  -webkit-mask-image:url("assets/illustrations/lake-shore.svg");
-  mask-image:url("assets/illustrations/lake-shore.svg");
+  top:0;
+  right:-4vw;
+  width:min(78vw,1080px);
+  height:clamp(240px,29vw,390px);
+  opacity:.16;
+  -webkit-mask-image:url("assets/illustrations/chairlift-line.svg");
+  mask-image:url("assets/illustrations/chairlift-line.svg");
   -webkit-mask-position:right top;
   mask-position:right top;
 }
 .guide-close{overflow:hidden}
 .guide-close::before{
-  right:-6%;
-  bottom:-14%;
-  width:min(78vw,1120px);
+  right:0;
+  bottom:-8%;
+  width:100%;
   height:90%;
-  opacity:.13;
-  -webkit-mask-image:url("assets/illustrations/woodland-contours.svg");
-  mask-image:url("assets/illustrations/woodland-contours.svg");
+  opacity:.18;
+  -webkit-mask-image:url("assets/illustrations/mountain-panorama.svg");
+  mask-image:url("assets/illustrations/mountain-panorama.svg");
+  -webkit-mask-size:cover;
+  mask-size:cover;
   -webkit-mask-position:right bottom;
   mask-position:right bottom;
 }
 .guide-article-header::before{
   top:0;
   right:0;
-  width:min(65vw,940px);
+  width:100%;
   height:min(45vw,600px);
-  opacity:.085;
-  -webkit-mask-image:url("assets/illustrations/ridge-contours.svg");
-  mask-image:url("assets/illustrations/ridge-contours.svg");
+  opacity:.13;
+  -webkit-mask-image:url("assets/illustrations/mountain-panorama.svg");
+  mask-image:url("assets/illustrations/mountain-panorama.svg");
+  -webkit-mask-size:cover;
+  mask-size:cover;
   -webkit-mask-position:right top;
   mask-position:right top;
 }
 .guide-intro>*,.guide-stories>.container,.guide-close-inner,.guide-article-head-inner,.guide-article-hero{position:relative;z-index:1}
 @media(max-width:700px){
-  .guide-intro::before{right:-12%;bottom:0;width:110%;height:220px;opacity:.04}
-  .guide-stories::before{top:0;right:-15%;width:120%;height:250px;opacity:.045}
-  .guide-close::before{right:-35%;bottom:-4%;width:135%;height:75%;opacity:.08}
+  .guide-intro::before{left:-15%;bottom:0;width:130%;height:220px;transform:none;opacity:.075}
+  .guide-stories::before{top:0;right:-36%;width:145%;height:250px;opacity:.1}
+  .guide-close::before{right:-35%;bottom:-4%;width:135%;height:75%;opacity:.11}
   .guide-article-header::before{display:none}
 }

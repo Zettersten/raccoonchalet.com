@@ -732,7 +732,12 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
 .text-link:hover{color:#7a3b2b}
 .text-link-light:hover,.legal-home-link:hover{color:#f1b18d}
 
-/* Quiet landscape drawings inhabit the open color fields around the photographs. */
+/* The mountains make a short visual threshold before the photo gallery. */
+.mountain-transition{position:relative;isolation:isolate;height:clamp(108px,10vw,150px);overflow:hidden;background:var(--forest)}
+.mountain-transition::before{content:"";position:absolute;inset:0;background:var(--cream);pointer-events:none;-webkit-mask:url("assets/illustrations/mountain-seam.svg") center bottom / 100% 100% no-repeat;mask:url("assets/illustrations/mountain-seam.svg") center bottom / 100% 100% no-repeat}
+.home-section{padding-top:clamp(3rem,5vw,5rem)}
+
+/* One place-specific drawing inhabits each open color field. */
 .home-section,.sleep-section,.availability,.details,.legal-hero{position:relative;isolation:isolate}
 .stories-section::after,.home-section::before,.sleep-section::before,.availability::before,.details::before,.site-footer::before,.legal-hero::before{
   content:"";
@@ -747,89 +752,97 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
 }
 .home-section::before{
   top:0;
-  right:0;
-  width:min(40vw,560px);
-  height:360px;
-  opacity:.055;
-  -webkit-mask-image:url("assets/illustrations/woodland-contours.svg");
-  mask-image:url("assets/illustrations/woodland-contours.svg");
+  right:-3vw;
+  width:min(55vw,760px);
+  height:300px;
+  opacity:.12;
+  -webkit-mask-image:url("assets/illustrations/ridge-contours.svg");
+  mask-image:url("assets/illustrations/ridge-contours.svg");
   -webkit-mask-position:right top;
   mask-position:right top;
 }
 .stories-section::after{
-  left:-13vw;
-  bottom:0;
-  width:min(82vw,1100px);
-  height:390px;
-  opacity:.11;
-  -webkit-mask-image:url("assets/illustrations/lake-shore.svg");
-  mask-image:url("assets/illustrations/lake-shore.svg");
-  -webkit-mask-position:left bottom;
-  mask-position:left bottom;
+  left:-3vw;
+  top:0;
+  width:min(57vw,760px);
+  height:690px;
+  opacity:.18;
+  -webkit-mask-image:url("assets/illustrations/falling-leaves.svg");
+  mask-image:url("assets/illustrations/falling-leaves.svg");
+  -webkit-mask-position:left top;
+  mask-position:left top;
 }
 .sleep-section::before{
-  top:3rem;
-  left:-10vw;
-  width:min(70vw,960px);
-  height:380px;
-  opacity:.095;
-  -webkit-mask-image:url("assets/illustrations/ridge-contours.svg");
-  mask-image:url("assets/illustrations/ridge-contours.svg");
+  top:0;
+  left:0;
+  width:100%;
+  height:430px;
+  opacity:.12;
+  -webkit-mask-image:url("assets/illustrations/mountain-panorama.svg");
+  mask-image:url("assets/illustrations/mountain-panorama.svg");
+  -webkit-mask-size:cover;
+  mask-size:cover;
   -webkit-mask-position:left top;
   mask-position:left top;
 }
 .availability::before{
   top:0;
-  right:-5vw;
-  width:min(69vw,900px);
-  height:340px;
-  opacity:.07;
-  -webkit-mask-image:url("assets/illustrations/lake-shore.svg");
-  mask-image:url("assets/illustrations/lake-shore.svg");
+  right:-7vw;
+  width:min(83vw,1150px);
+  height:360px;
+  opacity:.2;
+  -webkit-mask-image:url("assets/illustrations/chairlift-line.svg");
+  mask-image:url("assets/illustrations/chairlift-line.svg");
   -webkit-mask-position:right top;
   mask-position:right top;
 }
 .details::before{
-  left:-6vw;
-  bottom:-3rem;
-  width:min(47vw,680px);
-  height:510px;
-  opacity:.08;
-  -webkit-mask-image:url("assets/illustrations/woodland-contours.svg");
-  mask-image:url("assets/illustrations/woodland-contours.svg");
+  left:-8vw;
+  bottom:-1rem;
+  width:min(48vw,640px);
+  height:580px;
+  opacity:.18;
+  -webkit-mask-image:url("assets/illustrations/snowboard-contour.svg");
+  mask-image:url("assets/illustrations/snowboard-contour.svg");
   -webkit-mask-position:left bottom;
   mask-position:left bottom;
 }
 .site-footer::before{
-  top:5rem;
-  right:-12vw;
-  width:min(70vw,980px);
-  height:390px;
-  opacity:.14;
-  -webkit-mask-image:url("assets/illustrations/ridge-contours.svg");
-  mask-image:url("assets/illustrations/ridge-contours.svg");
+  top:4rem;
+  right:0;
+  width:100%;
+  height:380px;
+  opacity:.16;
+  -webkit-mask-image:url("assets/illustrations/mountain-panorama.svg");
+  mask-image:url("assets/illustrations/mountain-panorama.svg");
+  -webkit-mask-size:cover;
+  mask-size:cover;
   -webkit-mask-position:right center;
   mask-position:right center;
 }
 .legal-hero{overflow:hidden}
 .legal-hero::before{
-  right:-8vw;
+  right:0;
   bottom:-2rem;
-  width:min(68vw,900px);
+  width:100%;
   height:350px;
-  opacity:.12;
-  -webkit-mask-image:url("assets/illustrations/ridge-contours.svg");
-  mask-image:url("assets/illustrations/ridge-contours.svg");
+  opacity:.17;
+  -webkit-mask-image:url("assets/illustrations/mountain-panorama.svg");
+  mask-image:url("assets/illustrations/mountain-panorama.svg");
+  -webkit-mask-size:cover;
+  mask-size:cover;
   -webkit-mask-position:right bottom;
   mask-position:right bottom;
 }
 .home-section>.container,.stories-layout,.stories-reel-row,.sleep-layout,.availability>.container,.details-layout,.site-footer>.container,.legal-hero>.container{position:relative;z-index:1}
 @media(max-width:700px){
-  .home-section::before{right:-22vw;width:96vw;height:250px;opacity:.04}
-  .stories-section::after{left:-45vw;width:130vw;height:300px;opacity:.07}
-  .sleep-section::before{top:1rem;left:-42vw;width:130vw;height:260px;opacity:.06}
-  .availability::before{right:-57vw;width:130vw;height:250px;opacity:.045}
-  .details::before{left:-55vw;width:105vw;height:360px;opacity:.045}
-  .site-footer::before{top:3rem;right:-58vw;width:145vw;height:340px;opacity:.08}
-  .legal-hero::before{right:-62vw;bottom:-1rem;width:140vw;height:280px;opacity:.065}
+  .mountain-transition{height:92px}
+  .home-section{padding-top:2rem}
+  .home-section::before{right:-40vw;width:130vw;height:220px;opacity:.075}
+  .stories-section::after{left:-35vw;top:0;width:145vw;height:470px;opacity:.1}
+  .sleep-section::before{top:0;left:-35vw;width:145vw;height:245px;opacity:.075}
+  .availability::before{right:-67vw;width:170vw;height:270px;opacity:.12}
+  .details::before{left:-42vw;bottom:1rem;width:120vw;height:420px;opacity:.075}
+  .site-footer::before{top:3rem;right:-25vw;width:150vw;height:300px;opacity:.1}
+  .legal-hero::before{right:-25vw;bottom:-1rem;width:150vw;height:260px;opacity:.11}
 }
