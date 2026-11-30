@@ -13,26 +13,41 @@
     <meta property="og:title" content="Privacy Notice | Raccoon Chalet" />
     <meta property="og:description" content="A clear explanation of hosting, optional analytics, and booking links on the Raccoon Chalet website." />
     <title>Privacy Notice | Raccoon Chalet</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/brand/favicon-64.png" type="image/png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon-180.png" sizes="180x180" />
     <link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261028-6" />
+    <link rel="stylesheet" href="styles.css?v=20261130-2" />
+    <script type="module" src="site-navigation.js?v=20261130-1"></script>
   </head>
   <body class="legal-page">
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="legal-header">
-      <div class="container legal-header-inner">
-        <a class="brand" href="./" aria-label="Raccoon Chalet, home"><span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M4 17.5 20 5l16 12.5v17H4v-17Z"/><path d="M13 35V23.5l7-5 7 5V35"/><path d="M12 13.5h3m10 0h3"/></svg></span><span class="brand-name">Raccoon <em>Chalet</em></span></a>
-        <a class="legal-home-link" href="./">Explore the chalet</a>
-      </div>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Raccoon Chalet home"><img class="brand-logo" src="assets/brand/logo-white.png" width="1200" height="240" alt="" /></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html#inside">Photo gallery</a>
+        <a href="index.html#stories">Stories</a>
+        <a href="guide.html">Local guide</a>
+        <a href="guest-manual.html">Guest manual</a>
+      </nav>
+      <a class="header-book" href="index.html#availability">Check dates <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" /></svg></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span></button>
     </header>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" inert>
+      <a href="index.html#inside">Photo gallery</a>
+      <a href="index.html#stories">Stories</a>
+      <a href="guide.html">Local guide</a>
+      <a href="guest-manual.html">Guest manual</a>
+      <a href="index.html#availability">Check dates <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" /></svg></a>
+      <p>Five minutes from Bryce Resort. Basye, Virginia.</p>
+    </nav>
 
     <main id="main">
       <section class="legal-hero" aria-labelledby="privacy-title">
         <div class="container">
           <h1 id="privacy-title">Privacy notice.</h1>
-          <p>What happens when you browse the chalet, check dates, and choose to continue to Airbnb or Vrbo.</p>
-          <time datetime="2026-10-28">Updated October 28, 2026</time>
+          <p>What happens when you browse the chalet, watch its stories, check dates, and continue to another site.</p>
+          <time datetime="2026-11-30">Updated November 30, 2026</time>
         </div>
       </section>
 
@@ -41,6 +56,7 @@
           <span>On this page</span>
           <a href="#overview">The website</a>
           <a href="#hosting">Hosting &amp; dates</a>
+          <a href="#instagram">Instagram content</a>
           <a href="#analytics">Optional analytics</a>
           <a href="#choices">Your choice</a>
           <a href="#booking-sites">Booking sites</a>
@@ -57,6 +73,12 @@
             <h2 id="hosting-title">Hosting &amp; dates</h2>
             <p>GitHub Pages hosts this website. GitHub says it logs visitor IP addresses for security when a Pages site is visited. You can read more in <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages?utm_source=raccoonchalet.com&amp;utm_medium=referral&amp;utm_campaign=website#data-collection" referrerpolicy="origin">GitHub's Pages documentation</a>.</p>
             <p>The availability calendar reads a file from this website. Choosing dates does not place a reservation or send a booking request to us. If you continue to Airbnb, your selected check-in and check-out dates may be included in that link. Vrbo links do not include your selected dates.</p>
+          </section>
+
+          <section id="instagram" aria-labelledby="instagram-title">
+            <h2 id="instagram-title">Instagram content</h2>
+            <p>The chalet tour and any selected Story photos or videos in our on-site viewer are served from this website. Watching them there does not load an Instagram embed in your browser.</p>
+            <p>When you choose one of the Reels, the Instagram player loads inside this site. Instagram may then receive information about your visit and use cookies or similar technologies. Links to our Instagram account and current Stories take you to Instagram, where <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta’s privacy policy</a> applies.</p>
           </section>
 
           <section id="analytics" aria-labelledby="analytics-title">
@@ -88,8 +110,8 @@
 
     <footer class="legal-footer">
       <div class="container legal-footer-inner">
-        <span>Raccoon Chalet · Basye, Virginia</span>
-        <nav aria-label="Footer"><a href="./">Back to the chalet</a><a href="guest-manual.html">Guest manual</a><button type="button" data-privacy-settings>Analytics choices</button><a href="mailto:erik@zettersten.com">Contact</a></nav>
+        <a class="brand" href="index.html" aria-label="Raccoon Chalet home"><img class="brand-logo" src="assets/brand/logo-white.png" width="1200" height="240" alt="" /></a>
+        <nav aria-label="Footer"><a href="index.html#inside">Photo gallery</a><a href="index.html#stories">Stories</a><a href="guide.html">Local guide</a><a href="guest-manual.html">Guest manual</a><a href="privacy.html" aria-current="page">Privacy notice</a><button type="button" data-privacy-settings>Analytics choices</button><a href="mailto:erik@zettersten.com">Contact</a></nav>
       </div>
       <script type="module" src="privacy.js?v=20261028-2"></script>
     </footer>

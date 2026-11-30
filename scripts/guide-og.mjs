@@ -1,6 +1,9 @@
 import sharp from 'sharp';
 import { mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const logoPath = fileURLToPath(new URL('../assets/brand/logo-white.png', import.meta.url));
 
 const xml = value => String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[character]);
 
@@ -29,12 +32,14 @@ export async function createOgCard({ heroPath, outputPath, title, category }) {
   const overlay = `<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
     <defs><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#081b13" stop-opacity=".62"/><stop offset=".5" stop-color="#081b13" stop-opacity=".65"/><stop offset="1" stop-color="#081b13" stop-opacity=".85"/></linearGradient></defs>
     <rect width="1200" height="630" fill="url(#shade)"/>
-    <path d="M520 90H680" stroke="#e2c09f" stroke-width="2"/>
-    <text x="600" y="135" text-anchor="middle" fill="#ead6c1" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="600" letter-spacing="5">RACCOON CHALET</text>
     ${headline}
     <text x="600" y="535" text-anchor="middle" fill="#e5d6c2" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="600" letter-spacing="3">${xml(category.toUpperCase())} · BASYE, VIRGINIA</text>
     <path d="M520 558H680" stroke="#e2c09f" stroke-width="2"/>
   </svg>`;
+  const logo = await sharp(logoPath).resize({ width: 560 }).png().toBuffer();
   await mkdir(dirname(outputPath), { recursive: true });
-  await sharp(heroPath).resize(1200, 630, { fit: 'cover', position: 'attention' }).composite([{ input: Buffer.from(overlay) }]).png({ compressionLevel: 9 }).toFile(outputPath);
+  await sharp(heroPath).resize(1200, 630, { fit: 'cover', position: 'attention' }).composite([
+    { input: Buffer.from(overlay) },
+    { input: logo, left: 320, top: 35 },
+  ]).png({ compressionLevel: 9 }).toFile(outputPath);
 }

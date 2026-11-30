@@ -56,5 +56,5 @@ if (await exists(publishedPath)) {
   if (await exists(imageRoot)) await copyPublishedImages(imageRoot, join(destinationRoot, 'assets', 'guides'), join(process.cwd(), 'assets', 'guides'), sourceWins);
   console.log(`Restored published guide content; source article edits ${sourceWins ? 'merged' : 'not present'}.`);
 }
-await renderGuidePages(destinationRoot);
+await renderGuidePages(destinationRoot, { regenerateOgCards: true });
 await fingerprintAssets(destinationRoot);

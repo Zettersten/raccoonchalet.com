@@ -10,7 +10,7 @@ The browser fetches `./calendar.json` and `./guide-content.json` at runtime. The
 
 ## Guest manual download
 
-The guest manual page links to `assets/raccoon-chalet-guest-manual.pdf`, a public copy of Blue Maple's full rulebook with a branded cover. The private source PDF contains a Wi-Fi password and must not be added to the repository. To refresh the public copy, install PyMuPDF and ReportLab, then run `python scripts/prepare-public-guest-manual.py path/to/private-source.pdf`. The script removes the password, corrects the November 2026 parking and checkout instructions, and checks the resulting PDF before it is published. Review each new source for changed rules before regenerating the download.
+The guest manual page links to `assets/raccoon-chalet-guest-manual.pdf`, a public copy of Blue Maple's full rulebook with a branded cover. The private source PDF contains a Wi-Fi password and must not be added to the repository. To refresh the public copy, install PyMuPDF and ReportLab, then run `python scripts/prepare-public-guest-manual.py path/to/private-source.pdf`. The script removes the password, corrects the November 2026 parking and checkout instructions, and checks the resulting PDF before it is published. Review each new source for changed rules before regenerating the download. To update only the branded cover of the already approved public copy, run `python scripts/prepare-public-guest-manual.py --refresh-cover`; it keeps all 20 content pages intact.
 
 ## Local guide publishing
 

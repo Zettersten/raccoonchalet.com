@@ -1,6 +1,7 @@
 """Make the host's November 2026 rulebook safe to offer as a public PDF.
 
 Usage: python scripts/prepare-public-guest-manual.py SOURCE.pdf
+       python scripts/prepare-public-guest-manual.py --refresh-cover
 
 The source is deliberately kept outside this repository because it includes a
 Wi-Fi password. This script removes that password, corrects known outdated
@@ -13,6 +14,7 @@ from __future__ import annotations
 import argparse
 from io import BytesIO
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import pymupdf
 from reportlab.lib.colors import HexColor
@@ -89,9 +91,9 @@ def cover_pdf() -> bytes:
     )
     pdf.restoreState()
 
+    logo = ImageReader(str(ROOT / "assets" / "brand" / "logo-white.png"))
+    pdf.drawImage(logo, 48, 284, width=280, height=56, mask="auto")
     pdf.setFillColor(cream)
-    pdf.setFont("Helvetica-Bold", 11)
-    pdf.drawString(48, 305, "RACCOON CHALET")
     pdf.setFont("Times-Roman", 52)
     pdf.drawString(45, 233, "Guest manual")
     pdf.setFont("Helvetica", 13)
@@ -181,7 +183,41 @@ def build(source: Path) -> None:
     print(f"Created {OUTPUT} (21 pages; access password removed)")
 
 
+def refresh_cover(public_path: Path = OUTPUT) -> None:
+    """Replace only the cover of the already redacted public copy."""
+    existing = pymupdf.open(public_path)
+    if len(existing) != 21 or "PUBLIC GUEST COPY" not in existing[0].get_text():
+        existing.close()
+        raise ValueError("Expected the approved 21-page public guest manual")
+    original_pages = [page.get_text() for page in list(existing)[1:]]
+    refreshed = pymupdf.open(stream=cover_pdf(), filetype="pdf")
+    refreshed.insert_pdf(existing, from_page=1, to_page=20)
+    refreshed.set_metadata(existing.metadata)
+
+    with TemporaryDirectory(prefix="guest-manual-cover-", dir=public_path.parent) as folder:
+        candidate = Path(folder) / public_path.name
+        refreshed.save(candidate, garbage=4, clean=True, deflate=True)
+        refreshed.close()
+        existing.close()
+        check = pymupdf.open(candidate)
+        unchanged = len(check) == 21 and [page.get_text() for page in list(check)[1:]] == original_pages
+        check.close()
+        if not unchanged:
+            raise ValueError("Public guest manual content pages changed during cover refresh")
+        candidate.replace(public_path)
+    print(f"Refreshed brand cover in {public_path}; 20 approved content pages preserved")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("source", type=Path, help="Path to the private 20-page source PDF")
-    build(parser.parse_args().source)
+    parser.add_argument("source", type=Path, nargs="?", help="Path to the private 20-page source PDF")
+    parser.add_argument("--refresh-cover", action="store_true", help="Replace only the cover of the existing public PDF")
+    args = parser.parse_args()
+    if args.refresh_cover and args.source:
+        parser.error("--refresh-cover does not take a source PDF")
+    if args.refresh_cover:
+        refresh_cover()
+    elif args.source:
+        build(args.source)
+    else:
+        parser.error("provide a private source PDF or use --refresh-cover")

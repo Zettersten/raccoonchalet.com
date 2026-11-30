@@ -17,7 +17,7 @@
 
 .manual-page{background:var(--cream)}
 .manual-page a:focus-visible,.manual-page button:focus-visible{outline:2px solid var(--manual-focus);outline-offset:5px}
-.manual-hero{padding-top:92px;background:var(--cream)}
+.manual-hero{padding-top:0;background:var(--cream)}
 .manual-hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);width:min(100%,1540px);min-height:min(76svh,750px);margin-inline:auto}
 .manual-hero-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0;padding:clamp(3rem,6vw,7rem);padding-right:clamp(2rem,4vw,5rem)}
 .manual-hero h1{max-width:680px;margin:0;font-family:var(--serif);font-size:clamp(5rem,7.4vw,8rem);font-weight:400;line-height:.9;letter-spacing:-.035em;overflow-wrap:break-word;text-wrap:balance}
@@ -43,8 +43,8 @@
 .manual-layout{display:grid;grid-template-columns:minmax(190px,.27fr) minmax(0,1fr);gap:clamp(3rem,7vw,8rem);padding-block:clamp(4rem,8vw,8rem) clamp(6rem,10vw,10rem)}
 .manual-toc{position:sticky;top:2rem;align-self:start;display:flex;flex-direction:column;gap:.1rem;padding-top:1.25rem;border-top:1px solid var(--manual-rule)}
 .manual-toc p{margin:0 0 1rem;color:var(--manual-soft);font-size:.9rem;font-weight:600}
-.manual-toc a{display:flex;align-items:center;min-height:40px;padding:.3rem 0;color:var(--manual-copy);font-size:.9rem;font-weight:600;line-height:1.3;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:.25em;transition:color .2s,text-decoration-color .2s}
-.manual-toc a:hover{color:var(--manual-link);text-decoration-color:currentColor}
+.manual-toc a{display:flex;align-items:center;min-height:40px;padding:.3rem 0;color:var(--manual-copy);font-size:.9rem;font-weight:600;line-height:1.3;text-decoration:none;transition:color .2s}
+.manual-toc a:hover{color:var(--manual-link)}
 .manual-content{width:min(100%,830px);min-width:0}
 .manual-section{scroll-margin-top:2rem}
 .manual-section+.manual-section{margin-top:clamp(4rem,7vw,6.5rem);padding-top:clamp(4rem,7vw,6.5rem);border-top:1px solid var(--manual-rule)}
@@ -111,4 +111,47 @@
 }
 @media(prefers-reduced-motion:reduce){
   .manual-hero-link,.manual-close a svg{transition:none}
+}
+
+.manual-hero-link,.manual-close a{padding-bottom:0;border-bottom:0;transition:color .25s ease}
+.manual-hero-link:hover{color:#7a3b2b}
+.manual-close a:hover{color:#f1b18d}
+
+/* A quiet drawing in the paper half, then another beyond the stay details. */
+.manual-hero-copy,.manual-close{position:relative;isolation:isolate;overflow:hidden}
+.manual-hero-copy::before,.manual-close::before{
+  content:"";
+  position:absolute;
+  z-index:0;
+  pointer-events:none;
+  background:currentColor;
+  -webkit-mask-repeat:no-repeat;
+  mask-repeat:no-repeat;
+  -webkit-mask-size:contain;
+  mask-size:contain;
+  -webkit-mask-position:right bottom;
+  mask-position:right bottom;
+}
+.manual-hero-copy::before{
+  right:0;
+  bottom:0;
+  width:100%;
+  height:62%;
+  opacity:.06;
+  -webkit-mask-image:url("assets/illustrations/lake-shore.svg");
+  mask-image:url("assets/illustrations/lake-shore.svg");
+}
+.manual-close::before{
+  right:-5%;
+  bottom:-18%;
+  width:min(75vw,1050px);
+  height:95%;
+  opacity:.12;
+  -webkit-mask-image:url("assets/illustrations/ridge-contours.svg");
+  mask-image:url("assets/illustrations/ridge-contours.svg");
+}
+.manual-hero-copy>*,.manual-close-inner{position:relative;z-index:1}
+@media(max-width:700px){
+  .manual-hero-copy::before{display:none}
+  .manual-close::before{right:-34%;bottom:-5%;width:135%;height:78%;opacity:.08}
 }

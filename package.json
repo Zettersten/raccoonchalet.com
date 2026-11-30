@@ -6,7 +6,7 @@
   "scripts": {
     "build": "node scripts/build-site.mjs",
     "dev": "node scripts/build-site.mjs && node scripts/dev-server.mjs",
-    "check": "node --check app.js && node --check guide.js && node --check guide-motion.js && node --check calendar-ui.js && node --check privacy.js && node --check scripts/update-calendar.mjs && node --check scripts/build-site.mjs && node --check scripts/fingerprint-assets.mjs && node --check scripts/guide-pages.mjs && node --check scripts/guide-og.mjs && node --check scripts/publish-guide.mjs && node --check scripts/guide-publication-gate.mjs && node --check scripts/restore-published-guides.mjs && node --check scripts/submit-indexnow.mjs",
+    "check": "node --check site-navigation.js && node --check instagram-stories.js && node --check app.js && node --check photo-transition.js && node --check guide.js && node --check guide-motion.js && node --check calendar-ui.js && node --check privacy.js && node --check scripts/update-calendar.mjs && node --check scripts/validate-instagram-stories.mjs && node --check scripts/build-site.mjs && node --check scripts/fingerprint-assets.mjs && node --check scripts/guide-pages.mjs && node --check scripts/guide-og.mjs && node --check scripts/publish-guide.mjs && node --check scripts/guide-publication-gate.mjs && node --check scripts/restore-published-guides.mjs && node --check scripts/submit-indexnow.mjs && node scripts/validate-instagram-stories.mjs",
     "test": "node --test"
   },
   "dependencies": {

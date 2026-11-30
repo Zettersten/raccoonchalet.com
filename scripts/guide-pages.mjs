@@ -156,19 +156,31 @@ function articleHtml(article) {
   <meta name="twitter:image" content="${absolute(article.ogImage)}" />
   <title>${escape(title)}</title>
   <script type="application/ld+json">${scriptJson(structuredData)}</script>
-  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../../assets/brand/favicon-64.png" type="image/png" sizes="64x64" />
+  <link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon-180.png" sizes="180x180" />
   <link rel="preload" href="../../assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="../../assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="../../styles.css?v=20261029-guide" />
-  <link rel="stylesheet" href="../../guide.css?v=20261029-1" />
+  <link rel="stylesheet" href="../../styles.css?v=20261130-2" />
+  <link rel="stylesheet" href="../../guide.css?v=20261130-2" />
   <script type="module" src="../../guide-motion.js"></script>
+  <script type="module" src="../../site-navigation.js?v=20261130-1"></script>
 </head>
 <body class="guide-page guide-article-page">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="guide-header">
-    <a class="brand" href="../../index.html" aria-label="Raccoon Chalet home"><span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M4 17.5 20 5l16 12.5v17H4v-17Z"/><path d="M13 35V23.5l7-5 7 5V35"/><path d="M12 13.5h3m10 0h3"/></svg></span><span class="brand-name">Raccoon <em>Chalet</em></span></a>
-    <nav class="guide-nav" aria-label="Main navigation"><a href="../../index.html">The chalet</a><a href="../../guide.html" aria-current="page">Local guide</a><a href="../../guest-manual.html">Guest manual</a><a class="guide-nav-book" href="../../index.html#availability">Check dates <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" /></svg></a></nav>
+  <header class="site-header">
+    <a class="brand" href="../../index.html" aria-label="Raccoon Chalet home"><img class="brand-logo" src="../../assets/brand/logo-white.png" width="1200" height="240" alt="" /></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="../../index.html#inside">Photo gallery</a><a href="../../index.html#stories">Stories</a><a href="../../guide.html" aria-current="page">Local guide</a><a href="../../guest-manual.html">Guest manual</a></nav>
+    <a class="header-book" href="../../index.html#availability">Check dates <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" /></svg></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span></button>
   </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" inert>
+    <a href="../../index.html#inside">Photo gallery</a>
+    <a href="../../index.html#stories">Stories</a>
+    <a href="../../guide.html" aria-current="page">Local guide</a>
+    <a href="../../guest-manual.html">Guest manual</a>
+    <a href="../../index.html#availability">Check dates <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" /></svg></a>
+    <p>Five minutes from Bryce Resort, in Basye, Virginia.</p>
+  </nav>
   <main id="main"><article class="guide-article">
     <header class="guide-article-header"><div class="guide-reading-progress" aria-hidden="true"><span></span></div><div class="guide-article-head-inner">
       <a class="guide-back-link" href="../../guide.html">All stories</a>
@@ -181,12 +193,12 @@ function articleHtml(article) {
       </div>
     </div>
   </article></main>
-  <footer class="guide-footer"><div class="container guide-footer-disclosure"><p>With your permission, we use Microsoft Clarity to improve this website. Read our <a href="../../privacy.html">privacy notice</a> for details.</p></div><div class="container guide-footer-inner"><a class="brand" href="../../index.html"><span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M4 17.5 20 5l16 12.5v17H4v-17Z"/><path d="M13 35V23.5l7-5 7 5V35"/><path d="M12 13.5h3m10 0h3"/></svg></span><span class="brand-name">Raccoon <em>Chalet</em></span></a><nav aria-label="Footer"><a href="../../index.html">The chalet</a><a href="../../guest-manual.html">Guest manual</a><a href="../../privacy.html">Privacy notice</a><button type="button" data-privacy-settings>Analytics choices</button><a href="mailto:erik@zettersten.com">Contact</a></nav></div><script type="module" src="../../privacy.js?v=20261028-2"></script></footer>
+  <footer class="guide-footer"><div class="container guide-footer-disclosure"><p>With your permission, we use Microsoft Clarity to improve this website. Read our <a href="../../privacy.html">privacy notice</a> for details.</p></div><div class="container guide-footer-inner"><a class="brand" href="../../index.html" aria-label="Raccoon Chalet home"><img class="brand-logo" src="../../assets/brand/logo-white.png" width="1200" height="240" alt="" /></a><nav aria-label="Footer"><a href="../../index.html#inside">Photo gallery</a><a href="../../index.html#stories">Stories</a><a href="../../guide.html" aria-current="page">Local guide</a><a href="../../guest-manual.html">Guest manual</a><a href="../../privacy.html">Privacy notice</a><button type="button" data-privacy-settings>Analytics choices</button><a href="mailto:erik@zettersten.com">Contact</a></nav></div><script type="module" src="../../privacy.js?v=20261028-2"></script></footer>
 </body>
 </html>\n`;
 }
 
-export async function renderGuidePages(root) {
+export async function renderGuidePages(root, { regenerateOgCards = false } = {}) {
   root = resolve(root);
   assert(root.startsWith(`${PROJECT_ROOT}${sep}`), 'site output must be inside the project workspace');
   const contentPath = join(root, 'guide-content.json');
@@ -216,10 +228,14 @@ export async function renderGuidePages(root) {
   await mkdir(guideRoot, { recursive: true });
   for (const article of content.articles) {
     const ogPath = join(root, article.ogImage);
-    try {
-      await access(ogPath);
-    } catch {
+    if (regenerateOgCards) {
       await createOgCard({ heroPath: join(root, article.hero.src), outputPath: ogPath, title: article.title, category: article.category });
+    } else {
+      try {
+        await access(ogPath);
+      } catch {
+        await createOgCard({ heroPath: join(root, article.hero.src), outputPath: ogPath, title: article.title, category: article.category });
+      }
     }
     const destination = join(guideRoot, article.slug);
     await mkdir(destination, { recursive: true });
