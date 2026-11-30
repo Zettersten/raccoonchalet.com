@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="520" viewBox="0 0 1800 520" fill="none">
+  <defs>
+    <g id="chair" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="0" cy="0" r="5" fill="#000" stroke="none"/>
+      <path stroke-width="3.5" d="M0 5v59c0 11-9 19-20 19"/>
+      <path stroke-width="3" d="M-47 81V49h72v32M-55 78h88M-58 85h94M-49 94h78"/>
+      <path stroke-width="2.5" d="M-43 95v11h68V95M-43 64h68"/>
+    </g>
+  </defs>
+  <g stroke="#000" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path opacity=".72" stroke-width="3.2" d="M-40 200c430-27 859-67 1300-104 250-21 410-27 580-40"/>
+    <path opacity=".38" stroke-width="2" d="M-40 205c430-27 859-67 1300-104 250-21 410-27 580-40"/>
+    <g opacity=".58">
+      <path stroke-width="3" d="M1610 73v24m-47-10h94m-64 9-64 396m81-396 66 396m-147 0h147"/>
+      <path stroke-width="2.4" d="M1562 103h96m-111 33h126M1541 178h135M1534 222h147M1527 266h159M1520 310h173M1513 354h184M1505 398h198M1499 442h210"/>
+      <circle cx="1566" cy="86" r="7" stroke-width="2.2"/>
+      <circle cx="1601" cy="82" r="7" stroke-width="2.2"/>
+      <circle cx="1636" cy="79" r="7" stroke-width="2.2"/>
+    </g>
+  </g>
+  <use href="#chair" transform="translate(306 180)" opacity=".86"/>
+  <use href="#chair" transform="translate(834 136)" opacity=".74"/>
+  <use href="#chair" transform="translate(1304 92)" opacity=".65"/>
+</svg>

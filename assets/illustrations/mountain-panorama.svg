@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="460" viewBox="0 0 1800 460" fill="none">
+  <defs>
+    <linearGradient id="lower-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="68%" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1800" height="460">
+      <rect width="1800" height="460" fill="url(#lower-fade)"/>
+    </mask>
+  </defs>
+  <g mask="url(#fade-mask)">
+    <path fill="#000" opacity=".24" d="M0 291c68-3 125-19 184-60 76-52 128-66 191-53 56 12 96 50 163 48 70-2 114-61 175-100 47-31 87-30 128-5 74 45 96 73 178 72 61 0 113-29 162-69 61-50 130-40 202 0 65 38 103 60 163 60 82-1 140-51 254-73v349H0V291Z"/>
+    <path fill="#000" opacity=".47" d="M0 359c86-19 139-72 207-96 64-22 116-6 176 20 60 26 94 34 152 10 79-33 118-77 175-83 62-8 111 30 176 39 77 10 120-50 191-64 54-13 111 12 185 60 75 48 127 39 199 2 83-43 143-51 219-28 50 16 85 41 120 52v189H0V359Z"/>
+    <path fill="#000" d="M0 418c125-22 181-75 260-84 62-8 121 19 195 43 71 23 131 11 194-30 56-36 107-49 174-39 68 10 134 47 207 53 63 6 133-23 194-40 88-25 155-6 233 40 83 48 170 27 250-13 35-16 64-18 93-17v129H0v-42Z"/>
+  </g>
+</svg>
