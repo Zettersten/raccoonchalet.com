@@ -1,12 +1,4 @@
 {
-  "2026-11-29": {
-    "price": 116,
-    "min_stay": 1,
-    "max_stay": 0,
-    "available": 0,
-    "checkin": 0,
-    "checkout": 0
-  },
   "2026-11-30": {
     "price": 119,
     "min_stay": 1,
