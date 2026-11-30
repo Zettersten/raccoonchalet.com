@@ -1,4 +1,6 @@
 const root = document.documentElement;
+import { createPhotoTransition } from './photo-transition.js?v=20261130-1';
+
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 root.classList.add('js-ready');
 
@@ -33,65 +35,6 @@ function initArrival() {
   }
 }
 
-function initNavigation() {
-  const header = document.querySelector('.site-header');
-  const toggle = document.querySelector('.menu-toggle');
-  const menu = document.querySelector('.mobile-nav');
-  const progress = document.querySelector('.scroll-progress span');
-  const mobileBook = document.querySelector('.mobile-book');
-  const background = [document.querySelector('main'), document.querySelector('footer'), mobileBook].filter(Boolean);
-  if (!header || !toggle || !menu) return;
-
-  let ticking = false;
-  function updateScroll() {
-    header.classList.toggle('is-scrolled', window.scrollY > 40);
-    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-    if (progress) progress.style.transform = `scaleX(${scrollable > 0 ? Math.min(1, window.scrollY / scrollable) : 0})`;
-    if (mobileBook) mobileBook.classList.toggle('is-hidden', window.scrollY < window.innerHeight * .55);
-    ticking = false;
-  }
-  window.addEventListener('scroll', () => {
-    if (!ticking) { requestAnimationFrame(updateScroll); ticking = true; }
-  }, { passive: true });
-  updateScroll();
-
-  function closeMenu(restoreFocus = true) {
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open menu');
-    menu.classList.remove('is-open');
-    menu.inert = true;
-    background.forEach(element => { element.inert = false; });
-    header.classList.remove('menu-active');
-    document.body.classList.remove('menu-open');
-    if (restoreFocus) toggle.focus();
-  }
-  toggle.addEventListener('click', () => {
-    const opening = toggle.getAttribute('aria-expanded') !== 'true';
-    toggle.setAttribute('aria-expanded', String(opening));
-    toggle.setAttribute('aria-label', opening ? 'Close menu' : 'Open menu');
-    menu.classList.toggle('is-open', opening);
-    menu.inert = !opening;
-    background.forEach(element => { element.inert = opening; });
-    header.classList.toggle('menu-active', opening);
-    document.body.classList.toggle('menu-open', opening);
-    if (opening) menu.querySelector('a')?.focus();
-    else toggle.focus();
-  });
-  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => closeMenu(false)));
-  window.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') closeMenu();
-    if (event.key === 'Tab' && toggle.getAttribute('aria-expanded') === 'true') {
-      const focusable = [toggle, ...menu.querySelectorAll('a')];
-      const index = focusable.indexOf(document.activeElement);
-      if (event.shiftKey && index <= 0) { event.preventDefault(); focusable.at(-1).focus(); }
-      else if (!event.shiftKey && index === focusable.length - 1) { event.preventDefault(); focusable[0].focus(); }
-    }
-  });
-  window.matchMedia('(min-width: 1101px)').addEventListener('change', event => {
-    if (event.matches) closeMenu(false);
-  });
-}
-
 function initReveals() {
   const elements = document.querySelectorAll('.reveal');
   if (prefersReducedMotion.matches || !('IntersectionObserver' in window)) {
@@ -109,83 +52,182 @@ function initReveals() {
   elements.forEach(element => observer.observe(element));
 }
 
-function initStory() {
-  const chapters = [...document.querySelectorAll('.story-chapter')];
-  const images = [...document.querySelectorAll('.story-image')];
-  if (!chapters.length || !('IntersectionObserver' in window)) return;
-  let active = -1;
-  function setActive(index) {
-    if (index === active) return;
-    active = index;
-    chapters.forEach((chapter, i) => chapter.classList.toggle('is-active', i === index));
-    images.forEach((image, i) => image.classList.toggle('is-active', i === index));
-  }
-  const observer = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (entry.isIntersecting) setActive(Number(entry.target.dataset.story));
-    }
-  }, { rootMargin: '-42% 0px -42% 0px', threshold: 0 });
-  chapters.forEach(chapter => observer.observe(chapter));
-  setActive(0);
-}
-
-function initStoryDrift() {
-  const story = document.querySelector('.story');
-  const visual = story?.querySelector('.story-visual');
-  if (!story || !visual || prefersReducedMotion.matches) return;
-  let frame = 0;
-  const update = () => {
-    frame = 0;
-    if (window.innerWidth <= 700) return;
-    const rect = story.getBoundingClientRect();
-    if (rect.bottom < 0 || rect.top > window.innerHeight) return;
-    const progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-    visual.style.setProperty('--story-drift', `${((progress - .5) * 42).toFixed(1)}px`);
-  };
-  const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
-  window.addEventListener('scroll', schedule, { passive: true });
-  window.addEventListener('resize', schedule, { passive: true });
-  schedule();
-}
-
 function initGallery() {
-  const track = document.getElementById('gallery-track');
-  const previous = document.getElementById('gallery-prev');
-  const next = document.getElementById('gallery-next');
-  if (!track) return;
-  const step = () => (track.querySelector('.gallery-item')?.getBoundingClientRect().width ?? 380) + 18;
-  previous?.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: prefersReducedMotion.matches ? 'instant' : 'smooth' }));
-  next?.addEventListener('click', () => track.scrollBy({ left: step(), behavior: prefersReducedMotion.matches ? 'instant' : 'smooth' }));
+  const grid = document.getElementById('gallery-grid');
+  const expand = document.getElementById('gallery-expand');
+  const viewer = document.getElementById('photo-viewer');
+  if (!grid) return;
 
-  let pointerId = null;
-  let startX = 0;
-  let startScroll = 0;
-  track.addEventListener('pointerdown', event => {
-    if (event.pointerType === 'touch') return;
-    pointerId = event.pointerId;
-    startX = event.clientX;
-    startScroll = track.scrollLeft;
-    track.setPointerCapture(event.pointerId);
-  });
-  track.addEventListener('pointermove', event => {
-    if (event.pointerId !== pointerId) return;
-    track.scrollLeft = startScroll - (event.clientX - startX);
-  });
-  const endDrag = () => { pointerId = null; };
-  track.addEventListener('pointerup', endDrag);
-  track.addEventListener('pointercancel', endDrag);
-  track.addEventListener('keydown', event => {
-    if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
-      event.preventDefault();
-      track.scrollBy({ left: (event.key === 'ArrowRight' ? 1 : -1) * step(), behavior: prefersReducedMotion.matches ? 'instant' : 'smooth' });
+  const photos = [...grid.querySelectorAll('[data-gallery-photo]')];
+  if (!photos.length) return;
+
+  if (expand) {
+    const label = expand.querySelector('[data-gallery-expand-label]') || expand;
+    const setExpanded = expanded => {
+      grid.classList.toggle('is-expanded', expanded);
+      expand.setAttribute('aria-expanded', String(expanded));
+      label.textContent = expanded ? 'Show fewer photos' : `View all ${photos.length} photos`;
+    };
+    setExpanded(false);
+    expand.addEventListener('click', () => setExpanded(!grid.classList.contains('is-expanded')));
+  }
+
+  if (!viewer || typeof viewer.showModal !== 'function') return;
+  const image = document.getElementById('viewer-image');
+  const caption = document.getElementById('viewer-caption');
+  const count = document.getElementById('viewer-count');
+  const close = document.getElementById('viewer-close');
+  const previous = document.getElementById('viewer-prev');
+  const next = document.getElementById('viewer-next');
+  const stage = viewer.querySelector('.photo-viewer-stage');
+  const transitionCanvas = document.getElementById('viewer-transition-canvas');
+  if (!image || !caption || !count || !close || !previous || !next || !stage) return;
+  const photoTransition = transitionCanvas ? createPhotoTransition(transitionCanvas, { mode: 'contain' }) : null;
+
+  let activeIndex = 0;
+  let transitionRun = 0;
+  let trigger = null;
+  let previousOverflow = '';
+  let previousRootOverflowY = '';
+  let neighborPreloads = [];
+
+  function warmNeighborPhotos() {
+    if (navigator.connection?.saveData) return;
+    neighborPreloads = [-1, 1].map(offset => {
+      const preload = new Image();
+      preload.src = photos[(activeIndex + offset + photos.length) % photos.length].href;
+      return preload;
+    });
+  }
+
+  function showPhoto(index, direction = 1) {
+    const oldPhoto = photos[activeIndex];
+    activeIndex = (index + photos.length) % photos.length;
+    const photo = photos[activeIndex];
+    const thumbnail = photo.querySelector('img');
+    const alt = thumbnail?.alt || photo.dataset.caption || '';
+    caption.textContent = photo.dataset.caption || alt;
+    count.textContent = `${activeIndex + 1} / ${photos.length}`;
+    if (viewer.open) warmNeighborPhotos();
+    const run = ++transitionRun;
+    if (!viewer.open || !photoTransition || oldPhoto.href === photo.href) {
+      photoTransition?.hide();
+      transitionCanvas?.classList.remove('is-active');
+      image.src = photo.href;
+      image.alt = alt;
+      return;
     }
+
+    let revealed = false;
+    transitionCanvas.classList.add('is-active');
+    photoTransition.transition(oldPhoto.href, photo.href, direction, () => {
+      if (run !== transitionRun || !viewer.open) return;
+      revealed = true;
+      image.src = photo.href;
+      image.alt = alt;
+    }).then(async succeeded => {
+      if (run !== transitionRun || !viewer.open) return;
+      if (!revealed) {
+        image.src = photo.href;
+        image.alt = alt;
+      }
+      if (succeeded) {
+        try { await image.decode?.(); } catch { /* Keep the rendered frame if the fallback fails. */ }
+        if (run !== transitionRun || !viewer.open) return;
+        if (!image.naturalWidth) return;
+      }
+      photoTransition.hide();
+      transitionCanvas.classList.remove('is-active');
+    });
+  }
+
+  function openPhoto(index, source) {
+    trigger = source;
+    showPhoto(index);
+    previousOverflow = document.body.style.overflow;
+    previousRootOverflowY = document.documentElement.style.overflowY;
+    document.body.style.overflow = 'hidden';
+    document.documentElement.style.overflowY = 'hidden';
+    viewer.showModal();
+    warmNeighborPhotos();
+    close.focus();
+  }
+
+  photos.forEach((photo, index) => {
+    photo.addEventListener('click', event => {
+      event.preventDefault();
+      openPhoto(index, photo);
+    });
+  });
+  document.querySelectorAll('[data-hero-gallery]').forEach(link => {
+    const index = photos.findIndex(photo => photo.href === link.href);
+    if (index < 0) return;
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      openPhoto(index, link);
+    });
+  });
+  const heroOpenGallery = document.getElementById('hero-open-gallery');
+  heroOpenGallery?.addEventListener('click', event => {
+    event.preventDefault();
+    openPhoto(0, heroOpenGallery);
+  });
+
+  previous.addEventListener('click', () => showPhoto(activeIndex - 1, -1));
+  next.addEventListener('click', () => showPhoto(activeIndex + 1, 1));
+  close.addEventListener('click', () => viewer.close());
+
+  let touchStart = null;
+  viewer.addEventListener('touchstart', event => {
+    if (!stage.contains(event.target) || event.target.closest('button') || event.touches.length !== 1) {
+      touchStart = null;
+      return;
+    }
+    const touch = event.touches[0];
+    touchStart = { id: touch.identifier, x: touch.clientX, y: touch.clientY };
+  }, { passive: true });
+  viewer.addEventListener('touchmove', event => {
+    if (event.touches.length > 1) touchStart = null;
+  }, { passive: true });
+  viewer.addEventListener('touchend', event => {
+    if (!touchStart || event.changedTouches.length !== 1) return;
+    const touch = event.changedTouches[0];
+    if (touch.identifier !== touchStart.id) return;
+    const deltaX = touch.clientX - touchStart.x;
+    const deltaY = touch.clientY - touchStart.y;
+    touchStart = null;
+    if (Math.abs(deltaX) < 50 || Math.abs(deltaX) < Math.abs(deltaY) * 1.35) return;
+    showPhoto(activeIndex + (deltaX < 0 ? 1 : -1), deltaX < 0 ? 1 : -1);
+  }, { passive: true });
+  viewer.addEventListener('touchcancel', () => { touchStart = null; }, { passive: true });
+
+  viewer.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      showPhoto(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), event.key === 'ArrowRight' ? 1 : -1);
+    }
+  });
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+  viewer.addEventListener('close', () => {
+    transitionRun++;
+    photoTransition?.hide();
+    transitionCanvas?.classList.remove('is-active');
+    neighborPreloads = [];
+    document.body.style.overflow = previousOverflow;
+    document.documentElement.style.overflowY = previousRootOverflowY;
+    image.removeAttribute('src');
+    trigger?.focus();
+    trigger = null;
   });
 }
 
 function initHeroShader() {
   const hero = document.querySelector('.hero');
   const canvas = document.getElementById('hero-canvas');
-  if (!hero || !canvas || prefersReducedMotion.matches) return;
+  if (!hero || !canvas || prefersReducedMotion.matches || navigator.connection?.saveData) return;
+  const media = canvas.closest('.hero-photo') || hero;
   const gl = canvas.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'low-power' });
   if (!gl) return;
   canvas.addEventListener('webglcontextlost', event => {
@@ -213,6 +255,7 @@ function initHeroShader() {
     uniform vec2 u_mouse;
     uniform float u_time;
     uniform float u_scroll;
+    uniform float u_pointer_strength;
 
     float hash(vec2 p) {
       return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453);
@@ -222,18 +265,22 @@ function initHeroShader() {
       vec2 scale = u_resolution / u_image_resolution;
       float cover = max(scale.x, scale.y);
       vec2 visible = u_resolution / (u_image_resolution * cover);
-      visible *= 0.86;
-      vec2 sampleUV = (uv - 0.5) * visible + vec2(0.5, 0.55);
+      vec2 sampleUV = (uv - 0.5) * visible + vec2(0.5);
 
-      // A slow current moves through the image; the pointer gives it a gentle lens.
+      // The still photograph stays legible; only the area under the pointer refracts.
       float current = sin(sampleUV.y * 13.0 + u_time * 0.27) * sin(sampleUV.x * 8.0 - u_time * 0.18);
-      sampleUV.x += current * 0.0019;
+      sampleUV.x += current * 0.0025;
       vec2 delta = uv - u_mouse;
-      float lens = exp(-dot(delta, delta) * 12.0);
-      sampleUV += delta * lens * 0.015;
+      float lens = exp(-dot(delta, delta) * 23.0) * u_pointer_strength;
+      sampleUV += delta * lens * 0.045;
       sampleUV.y += u_scroll * 0.018;
 
       vec3 color = texture2D(u_image, sampleUV).rgb;
+      if (u_pointer_strength > 0.01) {
+        vec2 fringe = normalize(delta + vec2(0.0001)) * lens * 0.0025;
+        color.r = texture2D(u_image, sampleUV + fringe).r;
+        color.b = texture2D(u_image, sampleUV - fringe).b;
+      }
       float luminance = dot(color, vec3(0.299, 0.587, 0.114));
       color = mix(color * vec3(0.80, 0.91, 0.82), color * vec3(1.03, 0.98, 0.88), smoothstep(0.18, 0.9, luminance));
       float veil = 0.025 * sin(uv.y * 3.4 + u_time * 0.22) * sin(uv.x * 4.2 - u_time * 0.12);
@@ -282,6 +329,7 @@ function initHeroShader() {
     mouse: gl.getUniformLocation(program, 'u_mouse'),
     time: gl.getUniformLocation(program, 'u_time'),
     scroll: gl.getUniformLocation(program, 'u_scroll'),
+    pointerStrength: gl.getUniformLocation(program, 'u_pointer_strength'),
     image: gl.getUniformLocation(program, 'u_image'),
   };
   const texture = gl.createTexture();
@@ -295,21 +343,30 @@ function initHeroShader() {
 
   const pointer = { x: .5, y: .5 };
   const mouse = { x: .5, y: .5 };
-  hero.addEventListener('pointermove', event => {
-    const bounds = hero.getBoundingClientRect();
+  let pointerTarget = 0;
+  let pointerStrength = 0;
+  media.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse' || event.pointerType === 'pen') pointerTarget = 1;
+  });
+  media.addEventListener('pointermove', event => {
+    if (event.pointerType !== 'mouse' && event.pointerType !== 'pen') return;
+    const bounds = media.getBoundingClientRect();
     pointer.x = (event.clientX - bounds.left) / bounds.width;
     pointer.y = 1 - (event.clientY - bounds.top) / bounds.height;
   }, { passive: true });
-  hero.addEventListener('pointerleave', () => { pointer.x = .5; pointer.y = .5; });
+  media.addEventListener('pointerleave', () => { pointerTarget = 0; });
 
   let visible = true;
   let loaded = false;
   let frame = 0;
   let start = performance.now();
   let lastFrame = start;
+  let lastDraw = 0;
   const frozenTime = new URLSearchParams(location.search).get('t');
-  const observer = new IntersectionObserver(entries => { visible = entries[0]?.isIntersecting ?? false; if (visible && loaded && !frame) frame = requestAnimationFrame(render); }, { threshold: 0 });
-  observer.observe(hero);
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => { visible = entries[0]?.isIntersecting ?? false; if (visible && loaded && !frame) frame = requestAnimationFrame(render); }, { threshold: 0 });
+    observer.observe(hero);
+  }
   function resize() {
     const pixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
     const width = Math.round(canvas.clientWidth * pixelRatio);
@@ -324,16 +381,23 @@ function initHeroShader() {
   function render(now) {
     frame = 0;
     if (!loaded || !visible || document.hidden) return;
+    if (frozenTime === null && now - lastDraw < 32) {
+      frame = requestAnimationFrame(render);
+      return;
+    }
+    lastDraw = now;
     resize();
     const time = frozenTime === null ? (now - start) / 1000 : Number(frozenTime) || 0;
     const step = Math.min(.05, Math.max(0, (now - lastFrame) / 1000));
     const ease = 1 - Math.exp(-step * 8);
     mouse.x += (pointer.x - mouse.x) * ease;
     mouse.y += (pointer.y - mouse.y) * ease;
+    pointerStrength += (pointerTarget - pointerStrength) * ease;
     lastFrame = now;
     gl.uniform1f(uniforms.time, time);
     gl.uniform2f(uniforms.mouse, mouse.x, mouse.y);
     gl.uniform1f(uniforms.scroll, Math.min(1, window.scrollY / Math.max(1, hero.clientHeight)));
+    gl.uniform1f(uniforms.pointerStrength, pointerStrength);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     if (frozenTime === null) frame = requestAnimationFrame(render);
   }
@@ -353,13 +417,10 @@ function initHeroShader() {
     frame = requestAnimationFrame(render);
   };
   const fallback = hero.querySelector('.hero-fallback');
-  image.src = fallback?.currentSrc || fallback?.src || 'assets/deck-view-01.jpg';
+  image.src = fallback?.currentSrc || fallback?.src || 'assets/deck-view-02.jpg';
 }
 
 initArrival();
-initNavigation();
 initReveals();
-initStory();
-initStoryDrift();
 initGallery();
 initHeroShader();

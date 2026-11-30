@@ -41,12 +41,12 @@
 }
 
 .guide-page{background:var(--cream);color:var(--ink)}
-.guide-page a:focus-visible,.guide-page button:focus-visible{outline:2px solid:var(--guide-focus);outline-offset:5px}
+.guide-page a:focus-visible,.guide-page button:focus-visible{outline:2px solid var(--guide-focus);outline-offset:5px}
 .guide-header{position:absolute;z-index:20;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;gap:2rem;min-height:92px;padding:1.4rem 4vw;background:var(--forest);color:var(--white);border-bottom:1px solid var(--guide-cream-line-25)}
 .guide-header .brand{color:inherit}
 .guide-nav{display:flex;align-items:center;gap:clamp(1.2rem,3vw,3rem)}
 .guide-nav a{font-size:.9rem;font-weight:600;letter-spacing:0;text-transform:none;text-underline-offset:.45em}
-.guide-nav a:hover,.guide-nav a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:1px}
+.guide-nav a:hover,.guide-nav a[aria-current="page"]{color:#f1b18d;text-decoration:none}
 .guide-nav-book{display:inline-flex;align-items:center;gap:.7rem;padding:.85rem 1.05rem;border:1px solid var(--guide-cream-line-65)}
 .guide-page svg{width:1rem;height:1rem;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .guide-page .brand-symbol svg{width:23px;height:23px;stroke-width:1.4}
@@ -78,7 +78,7 @@
 .guide-fallback-list{border-top:1px solid var(--line)}
 .guide-fallback-list article{border-bottom:1px solid var(--line)}
 .guide-fallback-list a{display:block;padding:2rem 0 2.5rem}
-.guide-fallback-list a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+.guide-fallback-list a:hover h3{color:#7a3b2b;text-decoration:none}
 .guide-fallback-list span{color:var(--guide-story-meta);font-size:.85rem;font-weight:600;letter-spacing:0;text-transform:none}
 .guide-fallback-list h3{max-width:900px;margin:.8rem 0;font-family:var(--serif);font-size:clamp(2.5rem,4vw,4rem);font-weight:400;letter-spacing:-.02em;line-height:1.05}
 .guide-fallback-list p{max-width:66ch;margin:0;color:var(--guide-story-summary);font-size:.94rem;line-height:1.7}
@@ -92,7 +92,7 @@
 .guide-byline{display:flex;align-items:center;gap:.85rem;margin:1.55rem 0 0;color:var(--guide-story-summary);font-size:.86rem;font-weight:600;line-height:1.35}
 .guide-byline img{display:block;flex:none;width:44px;height:44px;object-fit:cover}
 .guide-feature h3{max-width:600px;margin:2rem 0 1.35rem;font-family:var(--serif);font-size:clamp(3.4rem,5vw,5.8rem);font-weight:400;letter-spacing:-.025em;line-height:.98;text-wrap:balance}
-.guide-feature h3 a:hover,.guide-story-row h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+.guide-feature h3 a:hover,.guide-story-row h3 a:hover{color:#7a3b2b;text-decoration:none}
 .guide-feature-dek{max-width:45ch;margin:0;color:var(--guide-feature-copy);font-size:.98rem;line-height:1.75}
 .guide-read-link{display:inline-flex;align-items:center;gap:1.3rem;margin-top:2.5rem;padding-bottom:.45rem;border-bottom:1px solid var(--ink);font-size:.9rem;font-weight:600;letter-spacing:0;text-transform:none}
 .guide-byline+.guide-read-link{margin-top:1.9rem}
@@ -121,7 +121,7 @@
 .guide-footer-inner{display:flex;justify-content:space-between;align-items:center;gap:2rem;min-height:130px;padding-block:2rem}
 .guide-footer nav{display:flex;align-items:center;flex-wrap:wrap;gap:1rem 2rem}
 .guide-footer nav a,.guide-footer nav button{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--guide-footer-link);font:inherit;font-size:.85rem;font-weight:600;letter-spacing:0;text-transform:none;cursor:pointer}
-.guide-footer nav a:hover,.guide-footer nav button:hover{text-decoration:underline;text-underline-offset:.3em}
+.guide-footer nav a:hover,.guide-footer nav button:hover{color:#f1b18d;text-decoration:none}
 
 /* The weekly publisher renders article pages from guide-content.json using these classes. */
 .guide-article-page .guide-header{position:relative;background:var(--forest)}
@@ -191,3 +191,97 @@
   .guide-article-hero figcaption{position:static;max-width:none;padding:.9rem 1.25rem;font-size:.82rem}
 }
 @media(prefers-reduced-motion:reduce){.guide-photo-shader{display:none}.guide-motion-ready .guide-intro,.guide-motion-ready .guide-stories-heading,.guide-motion-ready .guide-feature,.guide-motion-ready .guide-story-row,.guide-motion-ready .guide-close-inner,.guide-motion-ready .guide-article-hero,.guide-motion-ready .guide-article-body section{opacity:1;transform:none;transition:none}}
+
+/* Keep the chalet, guide, manual, and dates within reach on small screens. */
+.guide-footer nav a[aria-current="page"]{color:#f1b18d;text-decoration:none}
+@media(max-width:820px){
+  .guide-header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:.75rem;row-gap:.25rem;min-height:0;padding:.65rem 1.25rem .5rem}
+  .guide-header .brand{grid-column:1;grid-row:1;min-width:0}
+  .guide-header .brand-name{display:inline;font-size:clamp(.84rem,2.5vw,1rem)}
+  .guide-nav{grid-column:1/-1;grid-row:2;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:40px;gap:.45rem}
+  .guide-nav>a:first-child,.guide-nav>a:nth-child(2){display:inline-flex}
+  .guide-nav>a:not(.guide-nav-book){display:inline-flex;align-items:center;min-height:40px;white-space:nowrap}
+  .guide-nav-book{position:absolute;top:.65rem;right:1.25rem;min-height:40px;padding:.45rem .65rem;white-space:nowrap}
+  .guide-hero-content{padding-top:8rem}
+}
+@media(max-width:390px){
+  .guide-header .brand-name{font-size:.82rem}
+  .guide-header .brand-symbol{width:30px;height:30px}
+  .guide-header .brand-symbol svg{width:18px;height:18px}
+  .guide-nav a{font-size:.74rem}
+  .guide-nav-book{gap:.3rem;padding:.45rem .5rem}
+}
+
+.guide-hero::after{position:absolute;z-index:2;inset:0 0 auto;height:170px;content:"";background:linear-gradient(180deg,rgba(6,20,14,.62),transparent);pointer-events:none}
+.guide-article-header{padding-top:clamp(8rem,12vw,10rem)}
+
+.guide-footer .brand-logo{width:clamp(245px,24vw,330px)}
+.guide-hero-link,.guide-read-link,.guide-close a,.guide-back-link{border-bottom:0;padding-bottom:0;transition:color .25s ease}
+.guide-hero-link:hover,.guide-close a:hover,.guide-back-link:hover{color:#f1b18d}
+.guide-read-link:hover{color:#7a3b2b}
+
+/* Landscape linework belongs to the open editorial fields, never the photos. */
+.guide-intro,.guide-stories,.guide-close,.guide-article-header{position:relative;isolation:isolate}
+.guide-intro::before,.guide-stories::before,.guide-close::before,.guide-article-header::before{
+  content:"";
+  position:absolute;
+  z-index:0;
+  pointer-events:none;
+  background:currentColor;
+  -webkit-mask-repeat:no-repeat;
+  mask-repeat:no-repeat;
+  -webkit-mask-size:contain;
+  mask-size:contain;
+}
+.guide-intro::before{
+  right:-3vw;
+  bottom:0;
+  width:min(56vw,820px);
+  height:min(29vw,420px);
+  opacity:.065;
+  -webkit-mask-image:url("assets/illustrations/ridge-contours.svg");
+  mask-image:url("assets/illustrations/ridge-contours.svg");
+  -webkit-mask-position:right bottom;
+  mask-position:right bottom;
+}
+.guide-stories::before{
+  top:1.5rem;
+  right:0;
+  width:min(63vw,920px);
+  height:clamp(240px,32vw,460px);
+  opacity:.055;
+  -webkit-mask-image:url("assets/illustrations/lake-shore.svg");
+  mask-image:url("assets/illustrations/lake-shore.svg");
+  -webkit-mask-position:right top;
+  mask-position:right top;
+}
+.guide-close{overflow:hidden}
+.guide-close::before{
+  right:-6%;
+  bottom:-14%;
+  width:min(78vw,1120px);
+  height:90%;
+  opacity:.13;
+  -webkit-mask-image:url("assets/illustrations/woodland-contours.svg");
+  mask-image:url("assets/illustrations/woodland-contours.svg");
+  -webkit-mask-position:right bottom;
+  mask-position:right bottom;
+}
+.guide-article-header::before{
+  top:0;
+  right:0;
+  width:min(65vw,940px);
+  height:min(45vw,600px);
+  opacity:.085;
+  -webkit-mask-image:url("assets/illustrations/ridge-contours.svg");
+  mask-image:url("assets/illustrations/ridge-contours.svg");
+  -webkit-mask-position:right top;
+  mask-position:right top;
+}
+.guide-intro>*,.guide-stories>.container,.guide-close-inner,.guide-article-head-inner,.guide-article-hero{position:relative;z-index:1}
+@media(max-width:700px){
+  .guide-intro::before{right:-12%;bottom:0;width:110%;height:220px;opacity:.04}
+  .guide-stories::before{top:0;right:-15%;width:120%;height:250px;opacity:.045}
+  .guide-close::before{right:-35%;bottom:-4%;width:135%;height:75%;opacity:.08}
+  .guide-article-header::before{display:none}
+}
