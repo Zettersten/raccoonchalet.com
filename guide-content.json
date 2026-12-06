@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-06",
   "articles": [
     {
       "slug": "first-ski-weekend-bryce-resort",
@@ -614,6 +614,87 @@
           "title": "Contact Bryce Resort",
           "url": "https://bryceresort.com/contact",
           "checkedAt": "2026-11-29"
+        }
+      ],
+      "aiAssisted": true,
+      "imageDisclosure": "AI-generated editorial illustration. It does not show Raccoon Chalet or a specific local destination."
+    },
+    {
+      "slug": "new-market-history-day",
+      "title": "New Market History Day: Museum Access and a Flexible Plan",
+      "description": "Plan a history outing from Raccoon Chalet to New Market, with museum-access checks, group planning, and a flexible downtown walking option.",
+      "category": "Around the valley",
+      "season": "Year-round",
+      "author": "erik-zettersten",
+      "publishedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "hero": {
+        "src": "assets/guides/new-market-history-day-hero.webp",
+        "alt": "Atmospheric illustration of an imagined Virginia valley town and historic farm landscape in soft winter light."
+      },
+      "ogImage": "assets/guides/new-market-history-day-og.png",
+      "readingMinutes": 3,
+      "sections": [
+        {
+          "heading": "How should you confirm museum access before leaving Basye?",
+          "paragraphs": [
+            "Make museum access the first decision, before setting a departure time from Raccoon Chalet in Basye. VMI’s Virginia Museum of the Civil War page provides operating information and museum contact details. Use those contacts to confirm arrangements for your intended date rather than treating a tourism description as confirmation of admission.",
+            "Ask separately about indoor galleries, battlefield access, and Bushong Farm buildings. Explain any mobility needs and ask about suitable routes, seating, and drop-off arrangements. If a webpage is unavailable or its information is unclear, seek direct confirmation before making the museum the reason for the drive.",
+            "Read event dates as carefully as operating notices. The museum’s events page lists Christmas on the Farm for December 5, 2026, already past as of December 6, 2026. Consult that page for programs matching your stay, not as evidence that a previous event remains available."
+          ]
+        },
+        {
+          "heading": "Where should you navigate, and what should your group arrange?",
+          "paragraphs": [
+            "Save the museum destination as 8895 George Collins Parkway, New Market, Virginia. That is the New Market address on VMI’s museum page. Check the route from the chalet before choosing your departure time; this guide does not assume a driving duration.",
+            "Before contacting staff, agree whether everyone wants independent browsing or a shared guided experience. Give the museum your headcount, preferred date, and interests. Ask whether an interpreter-led visit can be arranged and whether advance booking is necessary. Do not assume that confirming general admission also reserves a guide.",
+            "Choose a group organizer to keep the museum’s response and share the destination with every driver. Ask staff about arrival and parking arrangements rather than selecting an unverified meeting point on the grounds."
+          ]
+        },
+        {
+          "heading": "What should a mixed-interest history group prioritize?",
+          "paragraphs": [
+            "Use one shared question to guide the visit: how did the Battle of New Market affect both the cadets and local households? Shenandoah County describes the museum’s interpretation as covering VMI cadets’ participation and families affected by the fighting. This offers a useful focus even when some visitors are more interested in daily life than military tactics.",
+            "Treat outdoor exploration as a separate choice. VMI describes a 300-acre battlefield park with walking trails and historic Bushong Farm. Ask staff which accessible portions would best complement your group’s interests, then choose a manageable route instead of trying to cover the whole property.",
+            "For self-paced interpretation, the museum page links to a battlefield audio tour and states that park admission is required. Confirm the applicable access arrangements before starting; an audio link is not permission to enter closed grounds."
+          ]
+        },
+        {
+          "heading": "How can downtown New Market fit into the outing?",
+          "paragraphs": [
+            "Keep the Historic New Market Downtown Self-Guided Walking Tour as a separate stop. The county’s listing describes more than 50 buildings and locations, with tour booklets distributed through the Town Office and local businesses. Select a small cluster of stops rather than committing everyone to the full tour.",
+            "The county’s New Market page lists the Town Offices at 9418 John Sevier Road and provides town contact information. Contact the office before the outing to ask where you can obtain a booklet on your chosen date. Do not assume that every business has copies or that an office pickup will fit your schedule.",
+            "Use the booklet to choose your route and a regrouping point. Treat listed buildings as interpretation stops, not invitations to enter private property or interiors."
+          ]
+        },
+        {
+          "heading": "What sequence leaves room to shorten the day?",
+          "paragraphs": [
+            "If museum access is confirmed, put that visit first and leave either the battlefield walk or downtown tour optional. If museum access remains uncertain, postpone that portion. The county-listed downtown walking tour provides a separate planning option once you have arranged the guide and selected your stops.",
+            "Before leaving Basye, agree on a return target and which optional stop to drop if the group tires. Plan dinner using Raccoon Chalet’s fully equipped kitchen and buy ingredients beforehand. That gives the group a practical way to shorten the outing without adding another errand on the return."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "New Market: Visit Shenandoah County",
+          "url": "https://visitshenandoahcounty.com/plan-your-visit/towns-and-villages/new-market/",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "title": "Virginia Museum of the Civil War: Virginia Military Institute",
+          "url": "https://www.vmi.edu/research/museums-and-archives/vmcw/",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "title": "Museum Events: Virginia Museum of the Civil War",
+          "url": "https://www.vmi.edu/research/museums-and-archives/vmcw/museum-events/",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "title": "Historic New Market Downtown Self-Guided Walking Tour",
+          "url": "https://visitshenandoahcounty.com/listing/historic-new-market-downtown-self-guided-walking-tour/1051/",
+          "checkedAt": "2026-12-06"
         }
       ],
       "aiAssisted": true,
