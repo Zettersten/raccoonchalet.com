@@ -1,22 +1,22 @@
 {
   "2026-12-08": {
-    "price": 83,
+    "price": 78,
     "min_stay": 1,
     "max_stay": 0,
-    "available": 1,
-    "checkin": 1,
+    "available": 0,
+    "checkin": 0,
     "checkout": 0
   },
   "2026-12-09": {
-    "price": 87,
+    "price": 81,
     "min_stay": 1,
     "max_stay": 0,
     "available": 0,
     "checkin": 2,
-    "checkout": 1
+    "checkout": 0
   },
   "2026-12-10": {
-    "price": 90,
+    "price": 84,
     "min_stay": 1,
     "max_stay": 0,
     "available": 1,
@@ -24,7 +24,7 @@
     "checkout": 2
   },
   "2026-12-11": {
-    "price": 309,
+    "price": 225,
     "min_stay": 1,
     "max_stay": 0,
     "available": 1,
@@ -32,7 +32,7 @@
     "checkout": 1
   },
   "2026-12-12": {
-    "price": 310,
+    "price": 226,
     "min_stay": 1,
     "max_stay": 0,
     "available": 1,
@@ -40,7 +40,7 @@
     "checkout": 1
   },
   "2026-12-13": {
-    "price": 91,
+    "price": 88,
     "min_stay": 1,
     "max_stay": 0,
     "available": 0,
@@ -48,7 +48,7 @@
     "checkout": 1
   },
   "2026-12-14": {
-    "price": 110,
+    "price": 102,
     "min_stay": 1,
     "max_stay": 0,
     "available": 0,
@@ -80,7 +80,7 @@
     "checkout": 1
   },
   "2026-12-18": {
-    "price": 295,
+    "price": 283,
     "min_stay": 1,
     "max_stay": 0,
     "available": 0,
@@ -88,7 +88,7 @@
     "checkout": 1
   },
   "2026-12-19": {
-    "price": 279,
+    "price": 265,
     "min_stay": 1,
     "max_stay": 0,
     "available": 0,
@@ -104,7 +104,7 @@
     "checkout": 2
   },
   "2026-12-21": {
-    "price": 224,
+    "price": 231,
     "min_stay": 1,
     "max_stay": 0,
     "available": 1,
@@ -112,7 +112,7 @@
     "checkout": 1
   },
   "2026-12-22": {
-    "price": 245,
+    "price": 233,
     "min_stay": 1,
     "max_stay": 0,
     "available": 1,
@@ -128,7 +128,7 @@
     "checkout": 1
   },
   "2026-12-24": {
-    "price": 315,
+    "price": 342,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -152,7 +152,7 @@
     "checkout": 1
   },
   "2026-12-27": {
-    "price": 342,
+    "price": 394,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -160,7 +160,7 @@
     "checkout": 1
   },
   "2026-12-28": {
-    "price": 342,
+    "price": 401,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -168,7 +168,7 @@
     "checkout": 1
   },
   "2026-12-29": {
-    "price": 360,
+    "price": 394,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -176,7 +176,7 @@
     "checkout": 1
   },
   "2026-12-30": {
-    "price": 360,
+    "price": 394,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -192,7 +192,7 @@
     "checkout": 1
   },
   "2027-01-01": {
-    "price": 737,
+    "price": 760,
     "min_stay": 3,
     "max_stay": 0,
     "available": 0,
@@ -200,7 +200,7 @@
     "checkout": 2
   },
   "2027-01-02": {
-    "price": 691,
+    "price": 707,
     "min_stay": 3,
     "max_stay": 0,
     "available": 0,
@@ -240,15 +240,15 @@
     "checkout": 1
   },
   "2027-01-07": {
-    "price": 136,
-    "min_stay": 2,
+    "price": 110,
+    "min_stay": 1,
     "max_stay": 0,
     "available": 1,
     "checkin": 1,
     "checkout": 1
   },
   "2027-01-08": {
-    "price": 386,
+    "price": 391,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -256,7 +256,7 @@
     "checkout": 1
   },
   "2027-01-09": {
-    "price": 412,
+    "price": 417,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -272,7 +272,7 @@
     "checkout": 1
   },
   "2027-01-11": {
-    "price": 173,
+    "price": 175,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -296,7 +296,7 @@
     "checkout": 1
   },
   "2027-01-14": {
-    "price": 373,
+    "price": 317,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -312,7 +312,7 @@
     "checkout": 2
   },
   "2027-01-16": {
-    "price": 512,
+    "price": 501,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -320,7 +320,7 @@
     "checkout": 2
   },
   "2027-01-17": {
-    "price": 506,
+    "price": 432,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -328,7 +328,7 @@
     "checkout": 2
   },
   "2027-01-18": {
-    "price": 200,
+    "price": 203,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -336,7 +336,7 @@
     "checkout": 2
   },
   "2027-01-19": {
-    "price": 140,
+    "price": 138,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -344,7 +344,7 @@
     "checkout": 1
   },
   "2027-01-20": {
-    "price": 142,
+    "price": 141,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -360,7 +360,7 @@
     "checkout": 1
   },
   "2027-01-22": {
-    "price": 387,
+    "price": 392,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -368,7 +368,7 @@
     "checkout": 1
   },
   "2027-01-23": {
-    "price": 459,
+    "price": 461,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -376,7 +376,7 @@
     "checkout": 1
   },
   "2027-01-24": {
-    "price": 180,
+    "price": 178,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -384,7 +384,7 @@
     "checkout": 1
   },
   "2027-01-25": {
-    "price": 183,
+    "price": 184,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -392,7 +392,7 @@
     "checkout": 1
   },
   "2027-01-26": {
-    "price": 144,
+    "price": 145,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -400,7 +400,7 @@
     "checkout": 1
   },
   "2027-01-27": {
-    "price": 154,
+    "price": 158,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -408,7 +408,7 @@
     "checkout": 1
   },
   "2027-01-28": {
-    "price": 168,
+    "price": 169,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -416,7 +416,7 @@
     "checkout": 1
   },
   "2027-01-29": {
-    "price": 466,
+    "price": 461,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -424,7 +424,7 @@
     "checkout": 1
   },
   "2027-01-30": {
-    "price": 404,
+    "price": 397,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -440,7 +440,7 @@
     "checkout": 1
   },
   "2027-02-01": {
-    "price": 164,
+    "price": 167,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -448,7 +448,7 @@
     "checkout": 1
   },
   "2027-02-02": {
-    "price": 141,
+    "price": 144,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -456,7 +456,7 @@
     "checkout": 1
   },
   "2027-02-03": {
-    "price": 142,
+    "price": 139,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -472,7 +472,7 @@
     "checkout": 1
   },
   "2027-02-05": {
-    "price": 489,
+    "price": 494,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -480,7 +480,7 @@
     "checkout": 1
   },
   "2027-02-06": {
-    "price": 495,
+    "price": 496,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -488,7 +488,7 @@
     "checkout": 1
   },
   "2027-02-07": {
-    "price": 182,
+    "price": 183,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -496,7 +496,7 @@
     "checkout": 1
   },
   "2027-02-08": {
-    "price": 180,
+    "price": 182,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -520,7 +520,7 @@
     "checkout": 1
   },
   "2027-02-11": {
-    "price": 381,
+    "price": 382,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -528,7 +528,7 @@
     "checkout": 1
   },
   "2027-02-12": {
-    "price": 596,
+    "price": 603,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -536,7 +536,7 @@
     "checkout": 1
   },
   "2027-02-13": {
-    "price": 595,
+    "price": 598,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -544,7 +544,7 @@
     "checkout": 1
   },
   "2027-02-14": {
-    "price": 594,
+    "price": 598,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -552,7 +552,7 @@
     "checkout": 1
   },
   "2027-02-15": {
-    "price": 217,
+    "price": 219,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -576,7 +576,7 @@
     "checkout": 2
   },
   "2027-02-18": {
-    "price": 161,
+    "price": 163,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -584,7 +584,7 @@
     "checkout": 2
   },
   "2027-02-19": {
-    "price": 460,
+    "price": 461,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -592,7 +592,7 @@
     "checkout": 2
   },
   "2027-02-20": {
-    "price": 461,
+    "price": 462,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -600,7 +600,7 @@
     "checkout": 1
   },
   "2027-02-21": {
-    "price": 181,
+    "price": 182,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -608,7 +608,7 @@
     "checkout": 1
   },
   "2027-02-22": {
-    "price": 178,
+    "price": 180,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -616,7 +616,7 @@
     "checkout": 1
   },
   "2027-02-23": {
-    "price": 139,
+    "price": 141,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -624,7 +624,7 @@
     "checkout": 1
   },
   "2027-02-24": {
-    "price": 140,
+    "price": 141,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -640,7 +640,7 @@
     "checkout": 1
   },
   "2027-02-26": {
-    "price": 436,
+    "price": 439,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -648,7 +648,7 @@
     "checkout": 1
   },
   "2027-02-27": {
-    "price": 432,
+    "price": 434,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -672,7 +672,7 @@
     "checkout": 1
   },
   "2027-03-02": {
-    "price": 187,
+    "price": 186,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -680,7 +680,7 @@
     "checkout": 1
   },
   "2027-03-03": {
-    "price": 188,
+    "price": 183,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -696,7 +696,7 @@
     "checkout": 1
   },
   "2027-03-05": {
-    "price": 551,
+    "price": 549,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -704,7 +704,7 @@
     "checkout": 1
   },
   "2027-03-06": {
-    "price": 563,
+    "price": 560,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -720,7 +720,7 @@
     "checkout": 1
   },
   "2027-03-08": {
-    "price": 224,
+    "price": 222,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -728,7 +728,7 @@
     "checkout": 1
   },
   "2027-03-09": {
-    "price": 199,
+    "price": 197,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -736,7 +736,7 @@
     "checkout": 1
   },
   "2027-03-10": {
-    "price": 190,
+    "price": 189,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -744,7 +744,7 @@
     "checkout": 1
   },
   "2027-03-11": {
-    "price": 203,
+    "price": 207,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -752,7 +752,7 @@
     "checkout": 1
   },
   "2027-03-12": {
-    "price": 511,
+    "price": 503,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -760,7 +760,7 @@
     "checkout": 1
   },
   "2027-03-13": {
-    "price": 473,
+    "price": 495,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -768,7 +768,7 @@
     "checkout": 1
   },
   "2027-03-14": {
-    "price": 187,
+    "price": 184,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -776,7 +776,7 @@
     "checkout": 1
   },
   "2027-03-15": {
-    "price": 209,
+    "price": 202,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -808,7 +808,7 @@
     "checkout": 1
   },
   "2027-03-19": {
-    "price": 505,
+    "price": 506,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -816,7 +816,7 @@
     "checkout": 1
   },
   "2027-03-20": {
-    "price": 496,
+    "price": 497,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -824,7 +824,7 @@
     "checkout": 1
   },
   "2027-03-21": {
-    "price": 205,
+    "price": 204,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -832,7 +832,7 @@
     "checkout": 1
   },
   "2027-03-22": {
-    "price": 259,
+    "price": 251,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -840,7 +840,7 @@
     "checkout": 1
   },
   "2027-03-23": {
-    "price": 254,
+    "price": 248,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -848,7 +848,7 @@
     "checkout": 1
   },
   "2027-03-24": {
-    "price": 253,
+    "price": 248,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -856,7 +856,7 @@
     "checkout": 1
   },
   "2027-03-25": {
-    "price": 226,
+    "price": 224,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -864,7 +864,7 @@
     "checkout": 1
   },
   "2027-03-26": {
-    "price": 712,
+    "price": 715,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -872,7 +872,7 @@
     "checkout": 1
   },
   "2027-03-27": {
-    "price": 684,
+    "price": 688,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -880,7 +880,7 @@
     "checkout": 1
   },
   "2027-03-28": {
-    "price": 348,
+    "price": 351,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -888,7 +888,7 @@
     "checkout": 1
   },
   "2027-03-29": {
-    "price": 242,
+    "price": 238,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -920,7 +920,7 @@
     "checkout": 1
   },
   "2027-04-02": {
-    "price": 561,
+    "price": 564,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -928,7 +928,7 @@
     "checkout": 1
   },
   "2027-04-03": {
-    "price": 533,
+    "price": 542,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -944,7 +944,7 @@
     "checkout": 1
   },
   "2027-04-05": {
-    "price": 252,
+    "price": 253,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -952,7 +952,7 @@
     "checkout": 1
   },
   "2027-04-06": {
-    "price": 230,
+    "price": 226,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -960,7 +960,7 @@
     "checkout": 1
   },
   "2027-04-07": {
-    "price": 224,
+    "price": 220,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -976,7 +976,7 @@
     "checkout": 1
   },
   "2027-04-09": {
-    "price": 564,
+    "price": 562,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1000,7 +1000,7 @@
     "checkout": 1
   },
   "2027-04-12": {
-    "price": 248,
+    "price": 250,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1016,7 +1016,7 @@
     "checkout": 1
   },
   "2027-04-14": {
-    "price": 199,
+    "price": 197,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1032,7 +1032,7 @@
     "checkout": 1
   },
   "2027-04-16": {
-    "price": 519,
+    "price": 524,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1040,7 +1040,7 @@
     "checkout": 1
   },
   "2027-04-17": {
-    "price": 558,
+    "price": 562,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1048,7 +1048,7 @@
     "checkout": 1
   },
   "2027-04-18": {
-    "price": 216,
+    "price": 219,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1056,7 +1056,7 @@
     "checkout": 1
   },
   "2027-04-19": {
-    "price": 236,
+    "price": 238,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1064,7 +1064,7 @@
     "checkout": 1
   },
   "2027-04-20": {
-    "price": 208,
+    "price": 207,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1080,54 +1080,6 @@
     "checkout": 1
   },
   "2027-04-22": {
-    "price": 203,
-    "min_stay": 2,
-    "max_stay": 0,
-    "available": 1,
-    "checkin": 1,
-    "checkout": 1
-  },
-  "2027-04-23": {
-    "price": 540,
-    "min_stay": 2,
-    "max_stay": 0,
-    "available": 1,
-    "checkin": 1,
-    "checkout": 1
-  },
-  "2027-04-24": {
-    "price": 531,
-    "min_stay": 2,
-    "max_stay": 0,
-    "available": 1,
-    "checkin": 1,
-    "checkout": 1
-  },
-  "2027-04-25": {
-    "price": 198,
-    "min_stay": 2,
-    "max_stay": 0,
-    "available": 1,
-    "checkin": 1,
-    "checkout": 1
-  },
-  "2027-04-26": {
-    "price": 223,
-    "min_stay": 2,
-    "max_stay": 0,
-    "available": 1,
-    "checkin": 1,
-    "checkout": 1
-  },
-  "2027-04-27": {
-    "price": 200,
-    "min_stay": 2,
-    "max_stay": 0,
-    "available": 1,
-    "checkin": 1,
-    "checkout": 1
-  },
-  "2027-04-28": {
     "price": 204,
     "min_stay": 2,
     "max_stay": 0,
@@ -1135,8 +1087,56 @@
     "checkin": 1,
     "checkout": 1
   },
+  "2027-04-23": {
+    "price": 544,
+    "min_stay": 2,
+    "max_stay": 0,
+    "available": 1,
+    "checkin": 1,
+    "checkout": 1
+  },
+  "2027-04-24": {
+    "price": 530,
+    "min_stay": 2,
+    "max_stay": 0,
+    "available": 1,
+    "checkin": 1,
+    "checkout": 1
+  },
+  "2027-04-25": {
+    "price": 196,
+    "min_stay": 2,
+    "max_stay": 0,
+    "available": 1,
+    "checkin": 1,
+    "checkout": 1
+  },
+  "2027-04-26": {
+    "price": 214,
+    "min_stay": 2,
+    "max_stay": 0,
+    "available": 1,
+    "checkin": 1,
+    "checkout": 1
+  },
+  "2027-04-27": {
+    "price": 193,
+    "min_stay": 2,
+    "max_stay": 0,
+    "available": 1,
+    "checkin": 1,
+    "checkout": 1
+  },
+  "2027-04-28": {
+    "price": 198,
+    "min_stay": 2,
+    "max_stay": 0,
+    "available": 1,
+    "checkin": 1,
+    "checkout": 1
+  },
   "2027-04-29": {
-    "price": 202,
+    "price": 201,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1144,7 +1144,7 @@
     "checkout": 1
   },
   "2027-04-30": {
-    "price": 521,
+    "price": 523,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1160,7 +1160,7 @@
     "checkout": 1
   },
   "2027-05-02": {
-    "price": 198,
+    "price": 199,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1168,7 +1168,7 @@
     "checkout": 1
   },
   "2027-05-03": {
-    "price": 206,
+    "price": 207,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1200,7 +1200,7 @@
     "checkout": 1
   },
   "2027-05-07": {
-    "price": 531,
+    "price": 533,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1208,7 +1208,7 @@
     "checkout": 1
   },
   "2027-05-08": {
-    "price": 519,
+    "price": 520,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1224,7 +1224,7 @@
     "checkout": 1
   },
   "2027-05-10": {
-    "price": 196,
+    "price": 197,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1240,7 +1240,7 @@
     "checkout": 1
   },
   "2027-05-12": {
-    "price": 234,
+    "price": 227,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1248,7 +1248,7 @@
     "checkout": 1
   },
   "2027-05-13": {
-    "price": 238,
+    "price": 239,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1256,7 +1256,7 @@
     "checkout": 1
   },
   "2027-05-14": {
-    "price": 584,
+    "price": 586,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1280,7 +1280,7 @@
     "checkout": 1
   },
   "2027-05-17": {
-    "price": 227,
+    "price": 228,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1288,7 +1288,7 @@
     "checkout": 1
   },
   "2027-05-18": {
-    "price": 181,
+    "price": 183,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1296,7 +1296,7 @@
     "checkout": 1
   },
   "2027-05-19": {
-    "price": 193,
+    "price": 194,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1312,7 +1312,7 @@
     "checkout": 1
   },
   "2027-05-21": {
-    "price": 579,
+    "price": 580,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1320,7 +1320,7 @@
     "checkout": 1
   },
   "2027-05-22": {
-    "price": 613,
+    "price": 614,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1336,7 +1336,7 @@
     "checkout": 1
   },
   "2027-05-24": {
-    "price": 232,
+    "price": 233,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1344,7 +1344,7 @@
     "checkout": 1
   },
   "2027-05-25": {
-    "price": 179,
+    "price": 180,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1352,7 +1352,7 @@
     "checkout": 1
   },
   "2027-05-26": {
-    "price": 176,
+    "price": 177,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1360,7 +1360,7 @@
     "checkout": 1
   },
   "2027-05-27": {
-    "price": 394,
+    "price": 395,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -1368,7 +1368,7 @@
     "checkout": 1
   },
   "2027-05-28": {
-    "price": 609,
+    "price": 608,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -1384,7 +1384,7 @@
     "checkout": 1
   },
   "2027-05-30": {
-    "price": 609,
+    "price": 611,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -1392,7 +1392,7 @@
     "checkout": 1
   },
   "2027-05-31": {
-    "price": 233,
+    "price": 232,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1400,7 +1400,7 @@
     "checkout": 1
   },
   "2027-06-01": {
-    "price": 188,
+    "price": 189,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1408,7 +1408,7 @@
     "checkout": 1
   },
   "2027-06-02": {
-    "price": 198,
+    "price": 199,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1416,7 +1416,7 @@
     "checkout": 1
   },
   "2027-06-03": {
-    "price": 227,
+    "price": 226,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1424,7 +1424,7 @@
     "checkout": 1
   },
   "2027-06-04": {
-    "price": 555,
+    "price": 553,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1432,7 +1432,7 @@
     "checkout": 1
   },
   "2027-06-05": {
-    "price": 544,
+    "price": 543,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1440,7 +1440,7 @@
     "checkout": 1
   },
   "2027-06-06": {
-    "price": 197,
+    "price": 196,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1448,7 +1448,7 @@
     "checkout": 1
   },
   "2027-06-07": {
-    "price": 224,
+    "price": 220,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1456,7 +1456,7 @@
     "checkout": 1
   },
   "2027-06-08": {
-    "price": 187,
+    "price": 184,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1480,7 +1480,7 @@
     "checkout": 1
   },
   "2027-06-11": {
-    "price": 488,
+    "price": 494,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1488,7 +1488,7 @@
     "checkout": 1
   },
   "2027-06-12": {
-    "price": 522,
+    "price": 529,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1496,7 +1496,7 @@
     "checkout": 1
   },
   "2027-06-13": {
-    "price": 224,
+    "price": 225,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1504,7 +1504,7 @@
     "checkout": 1
   },
   "2027-06-14": {
-    "price": 237,
+    "price": 238,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1512,7 +1512,7 @@
     "checkout": 1
   },
   "2027-06-15": {
-    "price": 198,
+    "price": 199,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1520,7 +1520,7 @@
     "checkout": 1
   },
   "2027-06-16": {
-    "price": 207,
+    "price": 204,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1536,7 +1536,7 @@
     "checkout": 1
   },
   "2027-06-18": {
-    "price": 504,
+    "price": 506,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1544,7 +1544,7 @@
     "checkout": 1
   },
   "2027-06-19": {
-    "price": 495,
+    "price": 497,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1560,7 +1560,7 @@
     "checkout": 1
   },
   "2027-06-21": {
-    "price": 245,
+    "price": 241,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1568,7 +1568,7 @@
     "checkout": 1
   },
   "2027-06-22": {
-    "price": 217,
+    "price": 212,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1576,7 +1576,7 @@
     "checkout": 1
   },
   "2027-06-23": {
-    "price": 238,
+    "price": 236,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1584,7 +1584,7 @@
     "checkout": 1
   },
   "2027-06-24": {
-    "price": 296,
+    "price": 298,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1592,7 +1592,7 @@
     "checkout": 1
   },
   "2027-06-25": {
-    "price": 726,
+    "price": 729,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1600,7 +1600,7 @@
     "checkout": 1
   },
   "2027-06-26": {
-    "price": 667,
+    "price": 671,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1640,7 +1640,7 @@
     "checkout": 1
   },
   "2027-07-01": {
-    "price": 446,
+    "price": 447,
     "min_stay": 4,
     "max_stay": 0,
     "available": 1,
@@ -1648,7 +1648,7 @@
     "checkout": 1
   },
   "2027-07-02": {
-    "price": 625,
+    "price": 628,
     "min_stay": 4,
     "max_stay": 0,
     "available": 1,
@@ -1656,7 +1656,7 @@
     "checkout": 1
   },
   "2027-07-03": {
-    "price": 631,
+    "price": 634,
     "min_stay": 4,
     "max_stay": 0,
     "available": 1,
@@ -1664,7 +1664,7 @@
     "checkout": 1
   },
   "2027-07-04": {
-    "price": 640,
+    "price": 641,
     "min_stay": 4,
     "max_stay": 0,
     "available": 1,
@@ -1672,7 +1672,7 @@
     "checkout": 1
   },
   "2027-07-05": {
-    "price": 222,
+    "price": 216,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1680,7 +1680,7 @@
     "checkout": 1
   },
   "2027-07-06": {
-    "price": 183,
+    "price": 189,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1688,7 +1688,7 @@
     "checkout": 1
   },
   "2027-07-07": {
-    "price": 217,
+    "price": 223,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1696,7 +1696,7 @@
     "checkout": 1
   },
   "2027-07-08": {
-    "price": 232,
+    "price": 267,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1704,7 +1704,7 @@
     "checkout": 1
   },
   "2027-07-09": {
-    "price": 653,
+    "price": 655,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1712,7 +1712,7 @@
     "checkout": 1
   },
   "2027-07-10": {
-    "price": 572,
+    "price": 594,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1720,7 +1720,7 @@
     "checkout": 1
   },
   "2027-07-11": {
-    "price": 211,
+    "price": 214,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1728,7 +1728,7 @@
     "checkout": 1
   },
   "2027-07-12": {
-    "price": 227,
+    "price": 222,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1744,7 +1744,7 @@
     "checkout": 1
   },
   "2027-07-14": {
-    "price": 207,
+    "price": 203,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1752,7 +1752,7 @@
     "checkout": 1
   },
   "2027-07-15": {
-    "price": 227,
+    "price": 228,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1760,7 +1760,7 @@
     "checkout": 1
   },
   "2027-07-16": {
-    "price": 632,
+    "price": 634,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1768,7 +1768,7 @@
     "checkout": 1
   },
   "2027-07-17": {
-    "price": 632,
+    "price": 633,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1776,7 +1776,7 @@
     "checkout": 1
   },
   "2027-07-18": {
-    "price": 233,
+    "price": 236,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1784,7 +1784,7 @@
     "checkout": 1
   },
   "2027-07-19": {
-    "price": 244,
+    "price": 245,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1792,7 +1792,7 @@
     "checkout": 1
   },
   "2027-07-20": {
-    "price": 216,
+    "price": 209,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1816,7 +1816,7 @@
     "checkout": 1
   },
   "2027-07-23": {
-    "price": 590,
+    "price": 609,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1824,7 +1824,7 @@
     "checkout": 1
   },
   "2027-07-24": {
-    "price": 607,
+    "price": 611,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1832,7 +1832,7 @@
     "checkout": 1
   },
   "2027-07-25": {
-    "price": 223,
+    "price": 222,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1840,7 +1840,7 @@
     "checkout": 1
   },
   "2027-07-26": {
-    "price": 254,
+    "price": 252,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1848,7 +1848,7 @@
     "checkout": 1
   },
   "2027-07-27": {
-    "price": 221,
+    "price": 201,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1856,7 +1856,7 @@
     "checkout": 1
   },
   "2027-07-28": {
-    "price": 220,
+    "price": 218,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1872,7 +1872,7 @@
     "checkout": 1
   },
   "2027-07-30": {
-    "price": 571,
+    "price": 592,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1880,7 +1880,7 @@
     "checkout": 1
   },
   "2027-07-31": {
-    "price": 589,
+    "price": 601,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1888,7 +1888,7 @@
     "checkout": 1
   },
   "2027-08-01": {
-    "price": 228,
+    "price": 229,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1896,7 +1896,7 @@
     "checkout": 1
   },
   "2027-08-02": {
-    "price": 252,
+    "price": 248,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1904,7 +1904,7 @@
     "checkout": 1
   },
   "2027-08-03": {
-    "price": 220,
+    "price": 215,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1912,7 +1912,7 @@
     "checkout": 1
   },
   "2027-08-04": {
-    "price": 232,
+    "price": 229,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1920,7 +1920,7 @@
     "checkout": 1
   },
   "2027-08-05": {
-    "price": 260,
+    "price": 261,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1928,7 +1928,7 @@
     "checkout": 1
   },
   "2027-08-06": {
-    "price": 661,
+    "price": 657,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1936,7 +1936,7 @@
     "checkout": 1
   },
   "2027-08-07": {
-    "price": 641,
+    "price": 644,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1944,7 +1944,7 @@
     "checkout": 1
   },
   "2027-08-08": {
-    "price": 223,
+    "price": 221,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1952,7 +1952,7 @@
     "checkout": 1
   },
   "2027-08-09": {
-    "price": 259,
+    "price": 257,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1960,7 +1960,7 @@
     "checkout": 1
   },
   "2027-08-10": {
-    "price": 230,
+    "price": 228,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1968,7 +1968,7 @@
     "checkout": 1
   },
   "2027-08-11": {
-    "price": 242,
+    "price": 239,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1976,7 +1976,7 @@
     "checkout": 1
   },
   "2027-08-12": {
-    "price": 258,
+    "price": 254,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1984,7 +1984,7 @@
     "checkout": 1
   },
   "2027-08-13": {
-    "price": 640,
+    "price": 638,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -1992,7 +1992,7 @@
     "checkout": 1
   },
   "2027-08-14": {
-    "price": 626,
+    "price": 627,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2008,7 +2008,7 @@
     "checkout": 1
   },
   "2027-08-16": {
-    "price": 236,
+    "price": 246,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2016,7 +2016,7 @@
     "checkout": 1
   },
   "2027-08-17": {
-    "price": 208,
+    "price": 214,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2024,7 +2024,7 @@
     "checkout": 1
   },
   "2027-08-18": {
-    "price": 211,
+    "price": 208,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2040,7 +2040,7 @@
     "checkout": 1
   },
   "2027-08-20": {
-    "price": 606,
+    "price": 612,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2048,7 +2048,7 @@
     "checkout": 1
   },
   "2027-08-21": {
-    "price": 623,
+    "price": 625,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2064,7 +2064,7 @@
     "checkout": 1
   },
   "2027-08-23": {
-    "price": 226,
+    "price": 220,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2088,7 +2088,7 @@
     "checkout": 1
   },
   "2027-08-26": {
-    "price": 212,
+    "price": 213,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2104,7 +2104,7 @@
     "checkout": 1
   },
   "2027-08-28": {
-    "price": 585,
+    "price": 586,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2112,7 +2112,7 @@
     "checkout": 1
   },
   "2027-08-29": {
-    "price": 217,
+    "price": 215,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2120,7 +2120,7 @@
     "checkout": 1
   },
   "2027-08-30": {
-    "price": 222,
+    "price": 219,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2136,7 +2136,7 @@
     "checkout": 1
   },
   "2027-09-01": {
-    "price": 192,
+    "price": 188,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2144,7 +2144,7 @@
     "checkout": 1
   },
   "2027-09-02": {
-    "price": 393,
+    "price": 394,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2152,7 +2152,7 @@
     "checkout": 1
   },
   "2027-09-03": {
-    "price": 650,
+    "price": 652,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2160,7 +2160,7 @@
     "checkout": 1
   },
   "2027-09-04": {
-    "price": 634,
+    "price": 636,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2168,7 +2168,7 @@
     "checkout": 1
   },
   "2027-09-05": {
-    "price": 625,
+    "price": 628,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2176,7 +2176,7 @@
     "checkout": 1
   },
   "2027-09-06": {
-    "price": 228,
+    "price": 226,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2184,7 +2184,7 @@
     "checkout": 1
   },
   "2027-09-07": {
-    "price": 181,
+    "price": 176,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2192,7 +2192,7 @@
     "checkout": 1
   },
   "2027-09-08": {
-    "price": 179,
+    "price": 174,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2200,7 +2200,7 @@
     "checkout": 1
   },
   "2027-09-09": {
-    "price": 197,
+    "price": 195,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2208,7 +2208,7 @@
     "checkout": 1
   },
   "2027-09-10": {
-    "price": 532,
+    "price": 533,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2216,7 +2216,7 @@
     "checkout": 1
   },
   "2027-09-11": {
-    "price": 511,
+    "price": 513,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2224,7 +2224,7 @@
     "checkout": 1
   },
   "2027-09-12": {
-    "price": 203,
+    "price": 205,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2240,7 +2240,7 @@
     "checkout": 1
   },
   "2027-09-14": {
-    "price": 188,
+    "price": 189,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2272,7 +2272,7 @@
     "checkout": 1
   },
   "2027-09-18": {
-    "price": 515,
+    "price": 518,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2280,7 +2280,7 @@
     "checkout": 1
   },
   "2027-09-19": {
-    "price": 208,
+    "price": 209,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2296,7 +2296,7 @@
     "checkout": 1
   },
   "2027-09-21": {
-    "price": 176,
+    "price": 175,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2304,7 +2304,7 @@
     "checkout": 1
   },
   "2027-09-22": {
-    "price": 180,
+    "price": 179,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2320,7 +2320,7 @@
     "checkout": 1
   },
   "2027-09-24": {
-    "price": 599,
+    "price": 601,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2328,7 +2328,7 @@
     "checkout": 1
   },
   "2027-09-25": {
-    "price": 569,
+    "price": 570,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2344,7 +2344,7 @@
     "checkout": 1
   },
   "2027-09-27": {
-    "price": 220,
+    "price": 217,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2352,7 +2352,7 @@
     "checkout": 1
   },
   "2027-09-28": {
-    "price": 191,
+    "price": 187,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2360,7 +2360,7 @@
     "checkout": 1
   },
   "2027-09-29": {
-    "price": 204,
+    "price": 200,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2376,7 +2376,7 @@
     "checkout": 1
   },
   "2027-10-01": {
-    "price": 705,
+    "price": 706,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2384,7 +2384,7 @@
     "checkout": 1
   },
   "2027-10-02": {
-    "price": 666,
+    "price": 668,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2392,7 +2392,7 @@
     "checkout": 1
   },
   "2027-10-03": {
-    "price": 237,
+    "price": 238,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2424,7 +2424,7 @@
     "checkout": 1
   },
   "2027-10-07": {
-    "price": 437,
+    "price": 436,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2432,7 +2432,7 @@
     "checkout": 1
   },
   "2027-10-08": {
-    "price": 661,
+    "price": 662,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2440,7 +2440,7 @@
     "checkout": 1
   },
   "2027-10-09": {
-    "price": 656,
+    "price": 658,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2448,7 +2448,7 @@
     "checkout": 1
   },
   "2027-10-10": {
-    "price": 691,
+    "price": 693,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2472,7 +2472,7 @@
     "checkout": 1
   },
   "2027-10-13": {
-    "price": 219,
+    "price": 218,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2488,7 +2488,7 @@
     "checkout": 1
   },
   "2027-10-15": {
-    "price": 842,
+    "price": 846,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2496,7 +2496,7 @@
     "checkout": 1
   },
   "2027-10-16": {
-    "price": 947,
+    "price": 951,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2504,7 +2504,7 @@
     "checkout": 1
   },
   "2027-10-17": {
-    "price": 260,
+    "price": 259,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2512,7 +2512,7 @@
     "checkout": 1
   },
   "2027-10-18": {
-    "price": 253,
+    "price": 249,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2520,7 +2520,7 @@
     "checkout": 1
   },
   "2027-10-19": {
-    "price": 209,
+    "price": 204,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2528,7 +2528,7 @@
     "checkout": 1
   },
   "2027-10-20": {
-    "price": 220,
+    "price": 215,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2544,7 +2544,7 @@
     "checkout": 1
   },
   "2027-10-22": {
-    "price": 781,
+    "price": 782,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2576,7 +2576,7 @@
     "checkout": 1
   },
   "2027-10-26": {
-    "price": 192,
+    "price": 188,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2584,7 +2584,7 @@
     "checkout": 1
   },
   "2027-10-27": {
-    "price": 193,
+    "price": 194,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2608,7 +2608,7 @@
     "checkout": 1
   },
   "2027-10-30": {
-    "price": 701,
+    "price": 703,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2616,7 +2616,7 @@
     "checkout": 1
   },
   "2027-10-31": {
-    "price": 218,
+    "price": 217,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2624,7 +2624,7 @@
     "checkout": 1
   },
   "2027-11-01": {
-    "price": 227,
+    "price": 224,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2632,7 +2632,7 @@
     "checkout": 1
   },
   "2027-11-02": {
-    "price": 186,
+    "price": 180,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2640,7 +2640,7 @@
     "checkout": 1
   },
   "2027-11-03": {
-    "price": 193,
+    "price": 186,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2648,7 +2648,7 @@
     "checkout": 1
   },
   "2027-11-04": {
-    "price": 207,
+    "price": 204,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2656,7 +2656,7 @@
     "checkout": 1
   },
   "2027-11-05": {
-    "price": 629,
+    "price": 626,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2672,7 +2672,7 @@
     "checkout": 1
   },
   "2027-11-07": {
-    "price": 211,
+    "price": 210,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2696,7 +2696,7 @@
     "checkout": 1
   },
   "2027-11-10": {
-    "price": 322,
+    "price": 320,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2704,7 +2704,7 @@
     "checkout": 1
   },
   "2027-11-11": {
-    "price": 294,
+    "price": 292,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2712,7 +2712,7 @@
     "checkout": 1
   },
   "2027-11-12": {
-    "price": 572,
+    "price": 567,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2720,7 +2720,7 @@
     "checkout": 1
   },
   "2027-11-13": {
-    "price": 580,
+    "price": 579,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2728,7 +2728,7 @@
     "checkout": 1
   },
   "2027-11-14": {
-    "price": 210,
+    "price": 211,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2736,7 +2736,7 @@
     "checkout": 1
   },
   "2027-11-15": {
-    "price": 223,
+    "price": 226,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2744,7 +2744,7 @@
     "checkout": 1
   },
   "2027-11-16": {
-    "price": 225,
+    "price": 227,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2752,7 +2752,7 @@
     "checkout": 1
   },
   "2027-11-17": {
-    "price": 184,
+    "price": 185,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2760,7 +2760,7 @@
     "checkout": 1
   },
   "2027-11-18": {
-    "price": 198,
+    "price": 197,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2768,7 +2768,7 @@
     "checkout": 1
   },
   "2027-11-19": {
-    "price": 622,
+    "price": 617,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2792,7 +2792,7 @@
     "checkout": 1
   },
   "2027-11-22": {
-    "price": 230,
+    "price": 228,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2800,7 +2800,7 @@
     "checkout": 1
   },
   "2027-11-23": {
-    "price": 289,
+    "price": 287,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2808,7 +2808,7 @@
     "checkout": 1
   },
   "2027-11-24": {
-    "price": 795,
+    "price": 797,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2824,7 +2824,7 @@
     "checkout": 1
   },
   "2027-11-26": {
-    "price": 1286,
+    "price": 1287,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2832,7 +2832,7 @@
     "checkout": 1
   },
   "2027-11-27": {
-    "price": 1169,
+    "price": 1170,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
@@ -2840,7 +2840,7 @@
     "checkout": 1
   },
   "2027-11-28": {
-    "price": 198,
+    "price": 199,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2848,7 +2848,7 @@
     "checkout": 1
   },
   "2027-11-29": {
-    "price": 212,
+    "price": 213,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2856,7 +2856,7 @@
     "checkout": 1
   },
   "2027-11-30": {
-    "price": 223,
+    "price": 222,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2864,7 +2864,7 @@
     "checkout": 1
   },
   "2027-12-01": {
-    "price": 170,
+    "price": 171,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2872,7 +2872,7 @@
     "checkout": 1
   },
   "2027-12-02": {
-    "price": 170,
+    "price": 172,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2888,7 +2888,7 @@
     "checkout": 1
   },
   "2027-12-04": {
-    "price": 450,
+    "price": 452,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
@@ -2904,7 +2904,15 @@
     "checkout": 1
   },
   "2027-12-06": {
-    "price": 175,
+    "price": 172,
+    "min_stay": 2,
+    "max_stay": 0,
+    "available": 1,
+    "checkin": 1,
+    "checkout": 1
+  },
+  "2027-12-07": {
+    "price": 154,
     "min_stay": 2,
     "max_stay": 0,
     "available": 1,
