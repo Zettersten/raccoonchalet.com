@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-13",
   "articles": [
     {
       "slug": "first-ski-weekend-bryce-resort",
@@ -695,6 +695,95 @@
           "title": "Historic New Market Downtown Self-Guided Walking Tour",
           "url": "https://visitshenandoahcounty.com/listing/historic-new-market-downtown-self-guided-walking-tour/1051/",
           "checkedAt": "2026-12-06"
+        }
+      ],
+      "aiAssisted": true,
+      "imageDisclosure": "AI-generated editorial illustration. It does not show Raccoon Chalet or a specific local destination."
+    },
+    {
+      "slug": "shenandoah-county-winter-hikes",
+      "title": "Winter Hikes Beyond the Slopes from Raccoon Chalet",
+      "description": "Compare Lake Laura, Eagles Edge and other official winter-hike suggestions, with practical checks for access, weather and footing.",
+      "category": "Around the valley",
+      "season": "Winter",
+      "author": "wendy-zettersten",
+      "publishedAt": "2026-12-13",
+      "updatedAt": "2026-12-13",
+      "hero": {
+        "src": "assets/guides/shenandoah-county-winter-hikes-hero.webp",
+        "alt": "Illustration of a quiet winter walking trail beside a lake, with bare trees and distant wooded hills."
+      },
+      "ogImage": "assets/guides/shenandoah-county-winter-hikes-og.png",
+      "readingMinutes": 3,
+      "sections": [
+        {
+          "heading": "Which walk makes sense for a Basye-based outing?",
+          "paragraphs": [
+            "Start your shortlist with Lake Laura for a walk around the water rather than a summit objective. Raccoon Chalet is in Basye, about five minutes from Bryce Resort. The county describes Lake Laura’s walking loop in Basye as 2.5 miles. That makes it a useful candidate for a separate outing, not simply a few minutes outdoors between other plans.",
+            "Bryce rates the trail easy to moderate and states that it is not wheelchair accessible. Its listed starting points include parking below the dam and the southern boat-launch parking lot. Choose an entrance before navigating, then use the contact information on the Lake Laura page to confirm winter pedestrian access and usable parking.",
+            "Read the page’s Lake Trail information separately from its seasonal lake operations. Do not assume that beach facilities or other services accompany a winter walk, and do not treat a general trail description as confirmation of today’s footing."
+          ]
+        },
+        {
+          "heading": "Which shorter option is worth considering near Woodstock?",
+          "paragraphs": [
+            "Eagles Edge at Seven Bends State Park offers a shorter distance target: the county describes a one-mile loop with river views and recommends the Lupton Road entrance. Consider it when your group wants a defined walk without committing to a longer ridge route.",
+            "The county’s park page identifies the Lupton entrance at 1191 Lupton Road, Woodstock, and distinguishes it from the Hollingsworth entrance. Save the intended entrance and download the trail guide linked on that page before departure. The park has trails of varying difficulty, so select Eagles Edge deliberately rather than adding an unfamiliar extension on arrival. Use the listed park contact to ask about the approach road, entrance and chosen trail."
+          ]
+        },
+        {
+          "heading": "When should guests consider a longer or rockier hike?",
+          "paragraphs": [
+            "The county’s winter roundup describes Buzzard Rock near Strasburg as a 2.9-mile out-and-back to the first overlook or 6.2 miles to the second. Choose the turnaround before leaving, and verify that your saved route matches that destination. The longer version should be a deliberate choice, not an automatic extension.",
+            "The same roundup describes Little Schloss as a more challenging 3.5-mile out-and-back ending in a rock scramble. For a low-pressure break from skiing, favor the lake or Eagles Edge instead. Reserve Little Schloss for a group comfortable with the terrain, and skip the scramble if footing is uncertain. Set a turnaround time that leaves daylight for the return."
+          ]
+        },
+        {
+          "heading": "Which older recommendation needs a separate closure check?",
+          "paragraphs": [
+            "The county’s six-hike winter article was published January 8, 2021. Treat it as a source of route ideas, not current access authorization.",
+            "Storybook Trail needs particular caution: the county also publishes a listing carrying a fire-damage closure warning. Leave it off your confirmed itinerary unless you obtain explicit confirmation that access has resumed. A favorable description in an older roundup does not resolve that warning, and a short route is not a substitute for verified access."
+          ]
+        },
+        {
+          "heading": "How should guests make the final go-or-no-go decision?",
+          "paragraphs": [
+            "Before departure, review Bryce’s Conditions page for its dated mountain report, weather information and base-area webcam. It reports resort ski and bike trail information; do not use those displays as clearance for Lake Laura or a county hiking route. Check the report date rather than assuming every panel was updated together.",
+            "For Lake Laura, use the lake page’s contact details; for Eagles Edge, use those on the county’s Seven Bends page. Ask specifically about closures, ice, fallen trees and whether the intended parking entrance is reachable. Consult those pages for operating information rather than relying on saved schedules.",
+            "Pack water, food, warm layers and a headlamp, and save your route before leaving. At the trailhead, read posted notices and reassess footing. If access is blocked or conditions exceed your group’s ability, turn back rather than improvising an unverified approach."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "6 Winter Hikes to Love in Shenandoah County, Virginia",
+          "url": "https://visitshenandoahcounty.com/blog/post/6-winter-hikes-to-love-in-shenandoah-county-virginia/",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "title": "Lake Laura at Bryce Resort",
+          "url": "https://bryceresort.com/summer/lake-laura",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "title": "Ten Easy Hikes in Shenandoah County, Virginia",
+          "url": "https://visitshenandoahcounty.com/blog/post/ten-easy-hikes-in-shenandoah-county-virginia/",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "title": "Seven Bends State Park",
+          "url": "https://visitshenandoahcounty.com/things-to-do/outdoors/seven-bends-state-park/",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "title": "Massanutten Story Book Trail: Fire-Damage Closure Listing",
+          "url": "https://visitshenandoahcounty.com/listing/massanutten-story-book-trail-closed-due-to-forrest-fire-damage/1148/",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "title": "Mountain Conditions at Bryce Resort",
+          "url": "https://bryceresort.com/mountain-info/conditions",
+          "checkedAt": "2026-12-13"
         }
       ],
       "aiAssisted": true,
