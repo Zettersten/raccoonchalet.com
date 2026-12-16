@@ -19,17 +19,17 @@
     "price": 383,
     "min_stay": 1,
     "max_stay": 0,
-    "available": 0,
-    "checkin": 2,
+    "available": 1,
+    "checkin": 1,
     "checkout": 1
   },
   "2026-12-19": {
     "price": 397,
     "min_stay": 1,
     "max_stay": 0,
-    "available": 0,
-    "checkin": 2,
-    "checkout": 2
+    "available": 1,
+    "checkin": 1,
+    "checkout": 1
   },
   "2026-12-20": {
     "price": 167,
@@ -37,7 +37,7 @@
     "max_stay": 0,
     "available": 0,
     "checkin": 2,
-    "checkout": 2
+    "checkout": 1
   },
   "2026-12-21": {
     "price": 216,
