@@ -72,7 +72,7 @@
     "checkout": 2
   },
   "2026-12-25": {
-    "price": 496,
+    "price": 495,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -120,7 +120,7 @@
     "checkout": 1
   },
   "2026-12-31": {
-    "price": 578,
+    "price": 474,
     "min_stay": 3,
     "max_stay": 0,
     "available": 0,
@@ -136,7 +136,7 @@
     "checkout": 2
   },
   "2027-01-02": {
-    "price": 676,
+    "price": 675,
     "min_stay": 3,
     "max_stay": 0,
     "available": 0,
@@ -2368,7 +2368,7 @@
     "checkout": 1
   },
   "2027-10-08": {
-    "price": 646,
+    "price": 645,
     "min_stay": 3,
     "max_stay": 0,
     "available": 1,
