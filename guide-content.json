@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-20",
   "articles": [
     {
       "slug": "first-ski-weekend-bryce-resort",
@@ -784,6 +784,76 @@
           "title": "Mountain Conditions at Bryce Resort",
           "url": "https://bryceresort.com/mountain-info/conditions",
           "checkedAt": "2026-12-13"
+        }
+      ],
+      "aiAssisted": true,
+      "imageDisclosure": "AI-generated editorial illustration. It does not show Raccoon Chalet or a specific local destination."
+    },
+    {
+      "slug": "mount-jackson-wine-cider-outing",
+      "title": "Planning a Wine and Cider Outing Near Mount Jackson",
+      "description": "Plan a one- or two-stop outing near Mount Jackson from Raccoon Chalet, with verified wine and cider options and practical transport checks.",
+      "category": "Around the valley",
+      "season": "Year-round",
+      "author": "erik-zettersten",
+      "publishedAt": "2026-12-20",
+      "updatedAt": "2026-12-20",
+      "hero": {
+        "src": "assets/guides/mount-jackson-wine-cider-outing-hero.webp",
+        "alt": "Illustration of wine and cider glasses in an imagined tasting room overlooking winter hills."
+      },
+      "ogImage": "assets/guides/mount-jackson-wine-cider-outing-og.png",
+      "readingMinutes": 3,
+      "sections": [
+        {
+          "heading": "Where can wine and cider drinkers share a stop?",
+          "paragraphs": [
+            "Consider The Winery at Kindred Pointe & Life is Hard Cider as your main destination. The official county listing places it at 3575 Conicville Road in Mount Jackson and describes both wine and hard cider. For a group with different drink preferences, that makes it a useful single-stop option to investigate rather than arranging separate winery and cidery visits.",
+            "The listing describes a climate-controlled pavilion tasting room and guided tastings, making an indoor visit worth investigating for December. Use its contact details to confirm your date, current operating schedule and tasting arrangements. Ask whether your party needs a reservation and whether wine and cider tastings can be accommodated together. Ask about nonalcoholic choices for anyone not drinking rather than assuming a particular selection."
+          ]
+        },
+        {
+          "heading": "Should you follow the whole scenic wine loop?",
+          "paragraphs": [
+            "The county’s Scenic Drives page describes a loop beginning in Woodstock that includes Wolf Gap, Cave Ridge, Kindred Pointe and Shenandoah Vineyards. Treat this as a selection of destinations, not a required itinerary. Raccoon Chalet is in Basye, so map your selected stops from the chalet rather than automatically driving to the published starting point. Save the destination addresses and return route before leaving.",
+            "If your group wants a second, more structured wine experience, the county’s Tours and Excursions page lists indoor Wolf Gap tastings by reservation and an owner-led winery tour. Ask whether the tasting and tour are separate bookings, how long your chosen experience takes and what is available on your date. Add that stop only after confirming transport and leaving enough time between reservations. Otherwise, keep Kindred Pointe as the entire outing."
+          ]
+        },
+        {
+          "heading": "Who will drive, and how will everyone return to Basye?",
+          "paragraphs": [
+            "Choose a driver who will not drink before making tasting reservations. If everyone wants to taste, arrange transport first. The county’s Transportation page lists Shenandoah Shores Management Group for personal-driver service and provides contact information. That is a lead to investigate, not confirmation of pickup in Basye or availability for your date.",
+            "Give the provider your pickup address, party size and proposed destinations. Ask whether the service uses your vehicle or supplies one, whether the driver waits during tastings, and whether the return to Raccoon Chalet is included. Get the agreed stops and pickup arrangements in writing before committing to venue bookings. If you cannot confirm a return ride, keep a nondrinking driver in the group rather than depending on an unbooked ride after tasting."
+          ]
+        },
+        {
+          "heading": "How should you handle food and optional outdoor time?",
+          "paragraphs": [
+            "The Scenic Drives page mentions picnicking and walking trails at Kindred Pointe. Before packing lunch, ask about current outside-food rules and where picnics are permitted. Do not build your meal plan around an assumed food service. Treat a walk as optional, and ask staff which paths are suitable that day rather than assuming the listing confirms current trail access.",
+            "For a straightforward plan, eat before departure and prepare dinner ingredients at the chalet before leaving. Raccoon Chalet has a fully equipped kitchen, so returning for a meal need not require another stop. Set your return pickup when booking transport, then fit any second venue inside that limit. Back at the chalet, the home theater or pool table offers a way to continue the evening without adding another drive."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Winery at Kindred Pointe & Life is Hard Cider",
+          "url": "https://visitshenandoahcounty.com/listing/the-winery-at-kindred-pointe-%26-life-is-hard-cider/986/",
+          "checkedAt": "2026-12-20"
+        },
+        {
+          "title": "Scenic Drives",
+          "url": "https://visitshenandoahcounty.com/things-to-do/scenic-drives/",
+          "checkedAt": "2026-12-20"
+        },
+        {
+          "title": "Tours and Excursions",
+          "url": "https://visitshenandoahcounty.com/plan-your-visit/tours/",
+          "checkedAt": "2026-12-20"
+        },
+        {
+          "title": "Transportation",
+          "url": "https://visitshenandoahcounty.com/plan-your-visit/transportation/",
+          "checkedAt": "2026-12-20"
         }
       ],
       "aiAssisted": true,
