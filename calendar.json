@@ -24,7 +24,7 @@
     "checkout": 2
   },
   "2026-12-24": {
-    "price": 368,
+    "price": 132,
     "min_stay": 1,
     "max_stay": 0,
     "available": 1,
@@ -32,15 +32,15 @@
     "checkout": 2
   },
   "2026-12-25": {
-    "price": 368,
-    "min_stay": 2,
+    "price": 132,
+    "min_stay": 1,
     "max_stay": 0,
     "available": 1,
     "checkin": 1,
     "checkout": 1
   },
   "2026-12-26": {
-    "price": 386,
+    "price": 138,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -48,7 +48,7 @@
     "checkout": 1
   },
   "2026-12-27": {
-    "price": 264,
+    "price": 132,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -56,7 +56,7 @@
     "checkout": 2
   },
   "2026-12-28": {
-    "price": 264,
+    "price": 132,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -64,7 +64,7 @@
     "checkout": 2
   },
   "2026-12-29": {
-    "price": 264,
+    "price": 132,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -72,7 +72,7 @@
     "checkout": 2
   },
   "2026-12-30": {
-    "price": 264,
+    "price": 132,
     "min_stay": 2,
     "max_stay": 0,
     "available": 0,
@@ -96,7 +96,7 @@
     "checkout": 2
   },
   "2027-01-02": {
-    "price": 478,
+    "price": 531,
     "min_stay": 3,
     "max_stay": 0,
     "available": 0,
