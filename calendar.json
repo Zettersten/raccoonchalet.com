@@ -2910,5 +2910,13 @@
     "available": 1,
     "checkin": 0,
     "checkout": 0
+  },
+  "2027-12-26": {
+    "price": 788,
+    "min_stay": 4,
+    "max_stay": 0,
+    "available": 1,
+    "checkin": 1,
+    "checkout": 1
   }
 }
