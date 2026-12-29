@@ -61,6 +61,9 @@ jobs:
           else
             node scripts/guide-publication-gate.mjs published/guide-content.json
           fi
+      - name: Check upcoming guide topic runway
+        continue-on-error: true
+        run: node scripts/check-guide-runway.mjs published/guide-content.json editorial-topics.json
       - name: Install image template dependency
         if: steps.due.outputs.due == 'true'
         run: npm ci

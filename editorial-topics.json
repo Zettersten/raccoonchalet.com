@@ -155,6 +155,191 @@
       ],
       "allowedDomains": ["visitshenandoahcounty.com"],
       "ownerNotes": ""
+    },
+    {
+      "slug": "bryce-ice-skating-family-outing",
+      "question": "What should a family check before an ice-skating outing at Bryce Resort, including gear, tickets, and current rink hours?",
+      "category": "Out in Basye",
+      "season": "Winter",
+      "months": [11, 12, 1, 2, 3],
+      "officialSources": [
+        "https://bryceresort.com/winter/ice-skating",
+        "https://bryceresort.com/mountain-info/hours"
+      ],
+      "allowedDomains": ["bryceresort.com"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "seven-bends-winter-walk",
+      "question": "How can guests plan a winter walk at Seven Bends State Park using current park alerts and its official trail guide?",
+      "category": "Around the valley",
+      "season": "Winter",
+      "months": [11, 12, 1, 2, 3],
+      "officialSources": [
+        "https://www.dcr.virginia.gov/state-parks/seven-bends",
+        "https://www.dcr.virginia.gov/state-parks/winter-hiking",
+        "https://www.dcr.virginia.gov/state-parks/document/data/trail-guide-sevenbends.pdf"
+      ],
+      "allowedDomains": ["dcr.virginia.gov"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "bryce-first-snowboard-lesson",
+      "question": "What should a first-time snowboarder check when booking a lesson and equipment at Bryce Resort?",
+      "category": "Out in Basye",
+      "season": "Winter",
+      "months": [11, 12, 1, 2, 3],
+      "officialSources": [
+        "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons",
+        "https://bryceresort.com/tickets/rentals"
+      ],
+      "allowedDomains": ["bryceresort.com"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "edinburg-mill-history-afternoon",
+      "question": "How can guests make an unhurried history stop at the Edinburg Mill while checking current museum access?",
+      "category": "Around the valley",
+      "season": "Year-round",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "officialSources": [
+        "https://edinburgmill.com/",
+        "https://visitshenandoahcounty.com/plan-your-visit/towns-and-villages/edinburg/"
+      ],
+      "allowedDomains": ["edinburgmill.com", "visitshenandoahcounty.com"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "strasburg-mural-and-town-walk",
+      "question": "How can guests explore Strasburg's murals and main-street shops at their own pace?",
+      "category": "Around the valley",
+      "season": "Year-round",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "officialSources": [
+        "https://visitshenandoahcounty.com/plan-your-visit/towns-and-villages/strasburg/",
+        "https://visitshenandoahcounty.com/plan-your-visit/trip-ideas/unique-finds/"
+      ],
+      "allowedDomains": ["visitshenandoahcounty.com"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "shenandoah-winter-skyline-drive",
+      "question": "What should guests check before a winter drive on Skyline Drive, including road closures and seasonal services?",
+      "category": "Around the valley",
+      "season": "Winter",
+      "months": [11, 12, 1, 2, 3],
+      "officialSources": [
+        "https://www.nps.gov/shen/planyourvisit/winter.htm",
+        "https://www.nps.gov/shen/planyourvisit/conditions.htm"
+      ],
+      "allowedDomains": ["nps.gov"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "bryce-ski-rental-checklist",
+      "question": "How can guests reserve skis or snowboard equipment at Bryce Resort and check ticket options without assuming a bundled purchase?",
+      "category": "Out in Basye",
+      "season": "Winter",
+      "months": [11, 12, 1, 2, 3],
+      "officialSources": [
+        "https://bryceresort.com/tickets/rentals",
+        "https://bryceresort.com/tickets"
+      ],
+      "allowedDomains": ["bryceresort.com"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "woodstock-and-seven-bends-day",
+      "question": "How might guests combine a walk in Woodstock with a visit to Seven Bends State Park while checking current trail access?",
+      "category": "Around the valley",
+      "season": "Year-round",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "officialSources": [
+        "https://visitshenandoahcounty.com/plan-your-visit/towns-and-villages/woodstock/",
+        "https://www.dcr.virginia.gov/state-parks/seven-bends"
+      ],
+      "allowedDomains": ["visitshenandoahcounty.com", "dcr.virginia.gov"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "mount-jackson-chip-factory-stop",
+      "question": "How can families plan a Route 11 Potato Chip Factory stop in Mount Jackson and confirm fry-viewing before going?",
+      "category": "Around the valley",
+      "season": "Year-round",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "officialSources": [
+        "https://www.virginia.org/listing/route-11-potato-chip-factory/5946/",
+        "https://visitshenandoahcounty.com/plan-your-visit/towns-and-villages/mount-jackson/"
+      ],
+      "allowedDomains": ["virginia.org", "visitshenandoahcounty.com"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "fort-valley-scenic-outing",
+      "question": "How can guests plan a quiet drive through Fort Valley while checking route and weather conditions themselves?",
+      "category": "Around the valley",
+      "season": "Year-round",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "officialSources": [
+        "https://visitshenandoahcounty.com/plan-your-visit/towns-and-villages/fort-valley/",
+        "https://visitshenandoahcounty.com/things-to-do/scenic-drives/"
+      ],
+      "allowedDomains": ["visitshenandoahcounty.com"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "bryce-evening-ski-session",
+      "question": "What should guests check before planning an evening ski or snowboard session at Bryce Resort?",
+      "category": "Out in Basye",
+      "season": "Winter",
+      "months": [12, 1, 2, 3],
+      "officialSources": [
+        "https://bryceresort.com/winter/ski-and-snowboard",
+        "https://bryceresort.com/mountain-info/hours",
+        "https://bryceresort.com/mountain-info/conditions"
+      ],
+      "allowedDomains": ["bryceresort.com"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "shenandoah-winter-hiking-plan",
+      "question": "How can guests choose a winter walk in Shenandoah National Park while checking trail and road conditions before travel?",
+      "category": "Around the valley",
+      "season": "Winter",
+      "months": [11, 12, 1, 2, 3],
+      "officialSources": [
+        "https://www.nps.gov/shen/planyourvisit/winter.htm",
+        "https://www.nps.gov/shen/planyourvisit/hiking-basics.htm",
+        "https://www.nps.gov/shen/planyourvisit/conditions.htm"
+      ],
+      "allowedDomains": ["nps.gov"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "woodstock-tower-view-planning",
+      "question": "How can guests plan a Woodstock Tower viewpoint stop while checking road and trail conditions?",
+      "category": "Around the valley",
+      "season": "Spring through fall",
+      "months": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "officialSources": [
+        "https://visitshenandoahcounty.com/listing/woodstock-tower/924/",
+        "https://visitshenandoahcounty.com/plan-your-visit/towns-and-villages/woodstock/"
+      ],
+      "allowedDomains": ["visitshenandoahcounty.com"],
+      "ownerNotes": ""
+    },
+    {
+      "slug": "bryce-family-ski-lesson-options",
+      "question": "How can adults compare current Bryce Resort lesson options for younger skiers before choosing a ski day?",
+      "category": "Out in Basye",
+      "season": "Winter",
+      "months": [11, 12, 1, 2, 3],
+      "officialSources": [
+        "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons",
+        "https://bryceresort.com/tickets/lessons"
+      ],
+      "allowedDomains": ["bryceresort.com"],
+      "ownerNotes": ""
     }
   ]
 }
