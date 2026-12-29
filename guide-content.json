@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-28",
   "articles": [
     {
       "slug": "first-ski-weekend-bryce-resort",
@@ -854,6 +854,88 @@
           "title": "Transportation",
           "url": "https://visitshenandoahcounty.com/plan-your-visit/transportation/",
           "checkedAt": "2026-12-20"
+        }
+      ],
+      "aiAssisted": true,
+      "imageDisclosure": "AI-generated editorial illustration. It does not show Raccoon Chalet or a specific local destination."
+    },
+    {
+      "slug": "seven-bends-winter-walk",
+      "title": "Planning a Winter Walk at Seven Bends State Park",
+      "description": "Plan a winter walk at Seven Bends State Park with official alerts, entrance details, trail-guide choices and practical preparation from Raccoon Chalet.",
+      "category": "Around the valley",
+      "season": "Winter",
+      "author": "wendy-zettersten",
+      "publishedAt": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "hero": {
+        "src": "assets/guides/seven-bends-winter-walk-hero.webp",
+        "alt": "Illustration of a winter riverside walking trail with bare trees, muted mountain ridges and two bundled walkers."
+      },
+      "ogImage": "assets/guides/seven-bends-winter-walk-og.png",
+      "readingMinutes": 3,
+      "sections": [
+        {
+          "heading": "What should you check before leaving the chalet?",
+          "paragraphs": [
+            "From Raccoon Chalet in Basye, begin your planning with the official Seven Bends park page, not a saved trail map. Read the alert banner first: the park gives that information priority over other content on its page. Use the same page for current operating information and ranger contact details.",
+            "Work out whether any notice changes your entrance, parking choice or walking route. If an alert names a trail absent from your downloaded guide, ask the park how the restriction affects your plan. Do not interpret a line on the map as confirmation of access. DCR recommends checking alerts and choosing lower-risk activities; unresolved access questions are a reason to postpone, not improvise."
+          ]
+        },
+        {
+          "heading": "Which entrance should you navigate to?",
+          "paragraphs": [
+            "Seven Bends has two access sites: Hollingsworth at 2111 S. Hollingsworth Road, Woodstock, and Lupton at 1191 Lupton Road, Woodstock. Both approach roads include a single-lane low-water bridge. Confirm the intended entrance before starting navigation, and ask about that specific approach if an access notice is unclear.",
+            "Download the guide before departure, then locate your chosen trail and the parking symbols. Trace the connection between them rather than assuming the park's main address is the right starting point. Keep a copy available on your phone and consider printing it. Before walking, agree which parking area everyone will return to. DCR recommends downloading trail information and understanding the route beforehand."
+          ]
+        },
+        {
+          "heading": "Which trail suits a modest winter outing?",
+          "paragraphs": [
+            "The supplied official guide lists Bass Bight as orange-blazed, 0.6 mile and easy, and Gokotta as lime-green-blazed, 1.2 miles and easy. Eagles Edge is also 0.6 mile but rated moderate. Talus is only 0.5 mile yet rated difficult. For a first winter visit, these ratings suggest starting with an easy option rather than simply choosing the shortest line in the table.",
+            "Calculate the complete walk from parking and back, including any section you must retrace. Do not treat an individual trail's listed mileage as an automatic round-trip total. Choose a turnaround point before setting off, and avoid adding an unfamiliar connecting trail merely because the first section felt comfortable. DCR advises reviewing distance and difficulty and asking a ranger when route details are uncertain."
+          ]
+        },
+        {
+          "heading": "What should you pack before the drive?",
+          "paragraphs": [
+            "Follow DCR's winter guidance with wool or synthetic layers, a warm hat and gloves, an extra insulating layer, and windproof or waterproof outerwear and boots. Carry a light and whistle. Check the forecast, and postpone during dangerous weather or weather advisories. These preparations apply even when your chosen trail is short.",
+            "Pack water and snacks before leaving, alongside the downloaded guide. DCR specifically recommends bringing these supplies rather than relying on finding them after arrival. Use the chalet's fully equipped kitchen to prepare what you want to carry. Put the map where it is easy to reach, not beneath everything else in the bag, so checking a junction does not become a chore."
+          ]
+        },
+        {
+          "heading": "How should you manage the walk itself?",
+          "paragraphs": [
+            "Choose an earlier outing rather than a late-afternoon start. Tell someone your route and expected return, and shorten the walk if anyone becomes cold or tired. DCR warns against icy footing and walking on frozen water. An easy trail rating is not a winter surface report; turn back rather than pushing through a slippery section.",
+            "Stay on established trails and carry out your rubbish. Do not create a bypass around an obstacle or restriction. DCR's responsible-recreation guidance supports keeping the outing low-risk and leaving the trail undamaged. If the sensible choice is an early return, Raccoon Chalet's home theater or pool table provides an indoor alternative without adding another destination to the day."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Seven Bends State Park: alerts, access and operating information",
+          "url": "https://www.dcr.virginia.gov/state-parks/seven-bends",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "title": "Seven Bends State Park Official Trail Guide",
+          "url": "https://www.dcr.virginia.gov/state-parks/document/data/trail-guide-sevenbends.pdf#page=2",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "title": "Winter Hiking and Wildlife at Virginia State Parks",
+          "url": "https://www.dcr.virginia.gov/state-parks/winter-hiking",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "title": "Recreate Responsibly at Virginia State Parks",
+          "url": "https://www.dcr.virginia.gov/state-parks/besafe",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "title": "Hiking Safety and Trail Etiquette in Virginia State Parks",
+          "url": "https://www.dcr.virginia.gov/state-parks/blog/hiking-safety-and-trail-etiquette-in-virginia-state-parks",
+          "checkedAt": "2026-12-28"
         }
       ],
       "aiAssisted": true,
