@@ -65,3 +65,6 @@ if (header && toggle && menu) {
   const desktop = window.matchMedia('(min-width: 1101px)');
   desktop.addEventListener('change', event => { if (event.matches) closeMenu(false); });
 }
+
+// Imported module URLs are not rewritten by the HTML asset fingerprint step.
+import('./winter-snow.js?v=20261229-2');
