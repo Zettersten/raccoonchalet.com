@@ -409,7 +409,7 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
 .hero-actions .text-link{white-space:nowrap}
 
 .home-section{padding-block:clamp(5rem,8vw,8rem) clamp(6rem,10vw,10rem);overflow:visible;background:var(--cream)}
-.home-heading{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.55fr);align-items:end;gap:clamp(2rem,8vw,8rem);margin-bottom:clamp(2.5rem,4vw,4rem)}
+.home-heading{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.55fr);align-items:end;gap:clamp(2rem,8vw,8rem);margin-bottom:clamp(1.75rem,2.5vw,2.5rem)}
 .home-heading h2{max-width:760px;font-size:clamp(3.8rem,6vw,6rem);line-height:.95}
 .home-heading h2 em{font-weight:400}
 .home-heading>p{max-width:370px;margin:0 0 .35rem;color:var(--tone-4c5d50);font-size:1rem;line-height:1.65}
@@ -732,10 +732,8 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
 .text-link:hover{color:#7a3b2b}
 .text-link-light:hover,.legal-home-link:hover{color:#f1b18d}
 
-/* The mountains make a short visual threshold before the photo gallery. */
-.mountain-transition{position:relative;isolation:isolate;height:clamp(108px,10vw,150px);overflow:hidden;background:var(--forest)}
-.mountain-transition::before{content:"";position:absolute;inset:0;background:var(--cream);pointer-events:none;-webkit-mask:url("assets/illustrations/mountain-seam.svg") center bottom / 100% 100% no-repeat;mask:url("assets/illustrations/mountain-seam.svg") center bottom / 100% 100% no-repeat}
-.home-section{padding-top:clamp(3rem,5vw,5rem)}
+/* A ridge lives behind the gallery heading instead of between two paper surfaces. */
+.home-section{padding-top:clamp(2.5rem,4vw,3.75rem)}
 
 /* One place-specific drawing inhabits each open color field. */
 .home-section,.sleep-section,.availability,.details,.legal-hero{position:relative;isolation:isolate}
@@ -752,14 +750,16 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
 }
 .home-section::before{
   top:0;
-  right:-3vw;
-  width:min(55vw,760px);
-  height:300px;
-  opacity:.12;
-  -webkit-mask-image:url("assets/illustrations/ridge-contours.svg");
-  mask-image:url("assets/illustrations/ridge-contours.svg");
-  -webkit-mask-position:right top;
-  mask-position:right top;
+  right:0;
+  width:100%;
+  height:clamp(230px,27vw,340px);
+  opacity:.1;
+  -webkit-mask-image:url("assets/illustrations/mountain-panorama.svg");
+  mask-image:url("assets/illustrations/mountain-panorama.svg");
+  -webkit-mask-size:cover;
+  mask-size:cover;
+  -webkit-mask-position:center top;
+  mask-position:center top;
 }
 .stories-section::after{
   left:-3vw;
@@ -836,9 +836,8 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
 }
 .home-section>.container,.stories-layout,.stories-reel-row,.sleep-layout,.availability>.container,.details-layout,.site-footer>.container,.legal-hero>.container{position:relative;z-index:1}
 @media(max-width:700px){
-  .mountain-transition{height:92px}
-  .home-section{padding-top:2rem}
-  .home-section::before{right:-40vw;width:130vw;height:220px;opacity:.075}
+  .home-section{padding-top:1.75rem}
+  .home-section::before{right:0;width:100%;height:230px;opacity:.065}
   .stories-section::after{left:-35vw;top:0;width:145vw;height:470px;opacity:.1}
   .sleep-section::before{top:0;left:-35vw;width:145vw;height:245px;opacity:.075}
   .availability::before{right:-67vw;width:170vw;height:270px;opacity:.12}
