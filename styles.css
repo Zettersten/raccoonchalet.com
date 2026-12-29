@@ -748,6 +748,7 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
   -webkit-mask-size:contain;
   mask-size:contain;
 }
+.home-section::before,.sleep-section::before,.site-footer::before{background:linear-gradient(to bottom,currentColor 0%,currentColor 30%,transparent 100%)}
 .home-section::before{
   top:0;
   right:0;
@@ -778,7 +779,6 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
   width:100%;
   height:540px;
   opacity:.12;
-  background:linear-gradient(to bottom,currentColor 0%,currentColor 30%,transparent 100%);
   -webkit-mask-image:url("assets/illustrations/mountain-panorama.svg");
   mask-image:url("assets/illustrations/mountain-panorama.svg");
   -webkit-mask-size:cover;
@@ -812,7 +812,7 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
   top:4rem;
   right:0;
   width:100%;
-  height:380px;
+  height:520px;
   opacity:.16;
   -webkit-mask-image:url("assets/illustrations/mountain-panorama.svg");
   mask-image:url("assets/illustrations/mountain-panorama.svg");
@@ -843,6 +843,6 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
   .sleep-section::before{top:0;left:-35vw;width:145vw;height:320px;opacity:.075}
   .availability::before{right:-67vw;width:170vw;height:270px;opacity:.12}
   .details::before{left:-42vw;bottom:1rem;width:120vw;height:420px;opacity:.075}
-  .site-footer::before{top:3rem;right:-25vw;width:150vw;height:300px;opacity:.1}
+  .site-footer::before{top:3rem;right:-25vw;width:150vw;height:340px;opacity:.1}
   .legal-hero::before{right:-25vw;bottom:-1rem;width:150vw;height:260px;opacity:.11}
 }
