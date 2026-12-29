@@ -776,8 +776,9 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
   top:0;
   left:0;
   width:100%;
-  height:430px;
+  height:540px;
   opacity:.12;
+  background:linear-gradient(to bottom,currentColor 0%,currentColor 30%,transparent 100%);
   -webkit-mask-image:url("assets/illustrations/mountain-panorama.svg");
   mask-image:url("assets/illustrations/mountain-panorama.svg");
   -webkit-mask-size:cover;
@@ -839,7 +840,7 @@ h2,h3,p{margin-top:0}.intro h2,.home-heading h2,.sleep-intro h2,.availability-he
   .home-section{padding-top:1.75rem}
   .home-section::before{right:0;width:100%;height:230px;opacity:.065}
   .stories-section::after{left:-35vw;top:0;width:145vw;height:470px;opacity:.1}
-  .sleep-section::before{top:0;left:-35vw;width:145vw;height:245px;opacity:.075}
+  .sleep-section::before{top:0;left:-35vw;width:145vw;height:320px;opacity:.075}
   .availability::before{right:-67vw;width:170vw;height:270px;opacity:.12}
   .details::before{left:-42vw;bottom:1rem;width:120vw;height:420px;opacity:.075}
   .site-footer::before{top:3rem;right:-25vw;width:150vw;height:300px;opacity:.1}
